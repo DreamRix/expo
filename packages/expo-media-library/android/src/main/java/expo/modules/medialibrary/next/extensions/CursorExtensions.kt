@@ -2,6 +2,14 @@ package expo.modules.medialibrary.next.extensions
 
 import android.database.Cursor
 
+fun Cursor.asSequence(offset: Int = 0) = sequence {
+  if (moveToPosition(offset)) {
+    while (moveToNext()) {
+      yield(this@asSequence)
+    }
+  }
+}
+
 fun Cursor.asIterable(): Iterable<Cursor> {
   return object : Iterable<Cursor> {
     override fun iterator(): Iterator<Cursor> = object : Iterator<Cursor> {
