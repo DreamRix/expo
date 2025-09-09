@@ -42,6 +42,8 @@ const __dirname = dirname(__filename);
       await fs.cp(binaryPath, appBinaryPath, { recursive: true });
     }
     if (startMode === 'TEST' || startMode === 'BUILD_AND_TEST') {
+      await testAsync(path.join(projectRoot, 'e2e/video-e2e.yaml'), deviceId, appBinaryPath);
+
       const maestroFlowFilePath = getMaestroFlowFilePath(projectRoot);
       await createMaestroFlowAsync({
         appId: APP_ID,

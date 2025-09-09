@@ -5,7 +5,7 @@ inputs:
   avd-api:
     description: 'API version used in AVD'
     required: false
-    default: '34'
+    default: '36'
   avd-name:
     description: 'Created AVD name'
     required: true
@@ -33,6 +33,11 @@ runs:
         sudo udevadm control --reload-rules
         sudo udevadm trigger --name-match=kvm
 
+    - name: List available adb devices
+      shell: bash
+      run: |
+        avdmanager list device
+
     # NOTE: When updating any emulator settings, please make sure all the settings are also updated in each retry step.
     # Sorry that we can't use a loop here, because GitHub Actions doesn't support it yet.
     - name: '💿 Setup Android Emulator #1'
@@ -44,6 +49,7 @@ runs:
         avd-name: ${{ inputs.avd-name }}
         arch: x86_64
         target: google_apis
+        profile: Pixel 9 Pro # want a bigger screen to avoid UI element not found issue
         emulator-options: -no-snapshot -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none -camera-front none
         script: |
           # Wait for emulator to fully ready
@@ -68,6 +74,7 @@ runs:
         avd-name: ${{ inputs.avd-name }}
         arch: x86_64
         target: google_apis
+        profile: Pixel 9 Pro # want a bigger screen to avoid UI element not found issue
         emulator-options: -no-snapshot -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none -camera-front none
         script: |
           # Wait for emulator to fully ready
@@ -92,6 +99,7 @@ runs:
         avd-name: ${{ inputs.avd-name }}
         arch: x86_64
         target: google_apis
+        profile: Pixel 9 Pro # want a bigger screen to avoid UI element not found issue
         emulator-options: -no-snapshot -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none -camera-front none
         script: |
           # Wait for emulator to fully ready
