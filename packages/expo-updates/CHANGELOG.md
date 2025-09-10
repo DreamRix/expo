@@ -9,6 +9,7 @@
 ### 🐛 Bug fixes
 
 - [iOS] Fix invalid path pattern in podspec for projects with spaces ([#38695](https://github.com/expo/expo/pull/38695) by [@kitten](https://github.com/kitten))
+- [Android] Propagate controller scope to state machine. ([#39526](https://github.com/expo/expo/pull/39526) by [@alanjhughes](https://github.com/alanjhughes))
 
 ### 💡 Others
 
