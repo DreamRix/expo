@@ -8,6 +8,8 @@
 
 ### 🐛 Bug fixes
 
+- [iOS] Fix UI on iPad.
+
 ### 💡 Others
 
 ## 6.0.10 — 2025-09-08
