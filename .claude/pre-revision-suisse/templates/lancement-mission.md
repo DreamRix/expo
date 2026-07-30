@@ -39,18 +39,25 @@ Documente toutes les hypothèses et limitations.
 
 1. Travailler dans un projet isolé, sur des copies locales.
 2. Fournir d'abord des données anonymisées ou pseudonymisées lorsque c'est possible.
-3. Initialiser le dossier :
+3. Situer l'outillage selon le mode d'installation :
 
    ```bash
-   python3 .claude/pre-revision-suisse/scripts/init_dossier.py \
+   OUTILS=./.claude/pre-revision-suisse      # installation par projet
+   OUTILS=~/.claude/pre-revision-suisse      # installation globale
+   ```
+
+4. Initialiser le dossier :
+
+   ```bash
+   python3 "$OUTILS/scripts/init_dossier.py" \
      --racine ./audit_pme --sources <répertoire des documents reçus>
    ```
 
-4. Vérifier l'intégrité à tout moment :
+5. Vérifier l'intégrité à tout moment :
 
    ```bash
-   python3 .claude/pre-revision-suisse/scripts/init_dossier.py --racine ./audit_pme --verifier
+   python3 "$OUTILS/scripts/init_dossier.py" --racine ./audit_pme --verifier
    ```
 
-5. Adapter les modules à la branche (construction, restauration, immobilier, commerce, cabinet de
+6. Adapter les modules à la branche (construction, restauration, immobilier, commerce, cabinet de
    services, informatique) en précisant les particularités dans « Points particuliers connus ».
