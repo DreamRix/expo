@@ -1,0 +1,19 @@
+id;objet_reconcilie;source_a;montant_a;source_b;montant_b;ecart;ecart_explique;nature_ecart;piste_audit;statut;constat_lie
+REC-001;Total débits / total crédits du journal;Journal des écritures;;Journal des écritures;;;;Aucun|Période|Méthode|Classification|Erreur;fichier / feuille / ligne;Réconcilié|Écart expliqué|Écart non expliqué;
+REC-002;Actif / passif;Bilan;;Bilan;;;;;;;
+REC-003;Grand-livre / balance générale;Grand-livre;;Balance;;;;;;;
+REC-004;Balance de clôture / comptes annuels;Balance;;Comptes annuels;;;;;;;
+REC-005;Solde d'ouverture / clôture N-1;Balance d'ouverture;;Comptes annuels N-1;;;;;;;
+REC-006;Résultat du compte de résultat / variation des capitaux propres;Compte de résultat;;Bilan;;;;;;;
+REC-007;Auxiliaire débiteurs / compte collectif;Balance âgée clients;;Grand-livre;;;;;;;
+REC-008;Auxiliaire créanciers / compte collectif;Balance âgée fournisseurs;;Grand-livre;;;;;;;
+REC-009;Soldes bancaires comptables / relevés;Grand-livre;;Relevés bancaires;;;;;;;
+REC-010;Inventaire des stocks / grand-livre;Inventaire;;Grand-livre;;;;;;;
+REC-011;Registre des immobilisations / grand-livre;Registre;;Grand-livre;;;;;;;
+REC-012;Chiffre d'affaires comptable / décomptes TVA;Comptes annuels;;Décomptes TVA;;;;;;;
+REC-013;Impôt préalable comptabilisé / décomptes TVA;Grand-livre;;Décomptes TVA;;;;;;;
+REC-014;Masse salariale comptable / déclaration AVS;Grand-livre;;Déclaration AVS;;;;;;;
+REC-015;Journal des salaires / certificats de salaire;Journal des salaires;;Certificats;;;;;;;
+REC-016;Charges sociales comptabilisées / décomptes des caisses;Grand-livre;;Décomptes;;;;;;;
+REC-017;Impôt à la source retenu / déclarations et paiements;Grand-livre;;Déclarations IS;;;;;;;
+REC-018;Résultat comptable / bénéfice imposable déclaré;Comptes annuels;;Déclaration fiscale;;;;;;;
