@@ -1,0 +1,2 @@
+id;domaine;question;document_requis;personne_devant_repondre;constat_lie;effet_potentiel_chf;effet_si_sans_reponse;priorite;date_demande;date_relance;date_reponse;statut
+PO-001;;;;;;;Limitation à mentionner dans le rapport;Haute|Moyenne|Basse;;;;Ouvert|Relancé|Répondu|Sans suite

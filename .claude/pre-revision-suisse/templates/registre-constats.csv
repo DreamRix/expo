@@ -1,0 +1,8 @@
+id;titre;domaine;gravite;statut;confiance;compte;periode;montant_connu;montant_potentiel;devise;materialite;faits;preuve;analyse;regle_applicable;source_verifiee;risque;incidence_comptable;incidence_fiscale;incidence_tva;recommandation;ecriture_proposee;documents_manquants;responsable;delai;statut_resolution
+FIN-001;;Comptabilité générale;Critique|Élevée|Moyenne|Faible;Confirmé|Probable|Possible|Non vérifiable|Sans anomalie identifiée;élevé|moyen|faible;;;;;CHF;au-dessus|en dessous;;fichier / feuille / ligne / n° pièce;;;;;;;;;JRN-001;;;;Ouvert|En cours|Résolu|Accepté par la direction
+TVA-001;;TVA;;;;;;;;CHF;;;;;;;;;;;;;;;;
+PAY-001;;Salaires et assurances sociales;;;;;;;;CHF;;;;;;;;;;;;;;;;
+TAX-001;;Fiscalité;;;;;;;;CHF;;;;;;;;;;;;;;;;
+CTL-001;;Contrôle interne;;;;;;;;CHF;;;;;;;;;;;;;;;;
+LEG-001;;Conformité légale / gouvernance;;;;;;;;CHF;;;;;;;;;;;;;;;;
+FRA-001;;Indicateur d'anomalie ou de fraude potentielle;;;;;;;;CHF;;;;;;;;;;;;;;;;
