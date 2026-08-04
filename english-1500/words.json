@@ -1,0 +1,7687 @@
+{
+  "title": "Les 1500 mots anglais les plus utiles, par thématique",
+  "accent": "Anglais britannique standard (RP)",
+  "total": 1500,
+  "themes": [
+    {
+      "id": 1,
+      "theme": "Mots-outils et connecteurs essentiels",
+      "words": [
+        {
+          "en": "the",
+          "ipa": "/ðə/",
+          "fr": "le, la, les"
+        },
+        {
+          "en": "a / an",
+          "ipa": "/ə/ /ən/",
+          "fr": "un, une"
+        },
+        {
+          "en": "and",
+          "ipa": "/ænd/",
+          "fr": "et"
+        },
+        {
+          "en": "but",
+          "ipa": "/bʌt/",
+          "fr": "mais"
+        },
+        {
+          "en": "or",
+          "ipa": "/ɔː/",
+          "fr": "ou"
+        },
+        {
+          "en": "so",
+          "ipa": "/səʊ/",
+          "fr": "donc, alors"
+        },
+        {
+          "en": "because",
+          "ipa": "/bɪˈkɒz/",
+          "fr": "parce que"
+        },
+        {
+          "en": "if",
+          "ipa": "/ɪf/",
+          "fr": "si"
+        },
+        {
+          "en": "when",
+          "ipa": "/wen/",
+          "fr": "quand"
+        },
+        {
+          "en": "while",
+          "ipa": "/waɪl/",
+          "fr": "pendant que"
+        },
+        {
+          "en": "although",
+          "ipa": "/ɔːlˈðəʊ/",
+          "fr": "bien que"
+        },
+        {
+          "en": "though",
+          "ipa": "/ðəʊ/",
+          "fr": "quoique, pourtant"
+        },
+        {
+          "en": "however",
+          "ipa": "/haʊˈevə/",
+          "fr": "cependant"
+        },
+        {
+          "en": "therefore",
+          "ipa": "/ˈðeəfɔː/",
+          "fr": "par conséquent"
+        },
+        {
+          "en": "then",
+          "ipa": "/ðen/",
+          "fr": "alors, ensuite"
+        },
+        {
+          "en": "also",
+          "ipa": "/ˈɔːlsəʊ/",
+          "fr": "aussi, également"
+        },
+        {
+          "en": "too",
+          "ipa": "/tuː/",
+          "fr": "aussi (en fin de phrase)"
+        },
+        {
+          "en": "as",
+          "ipa": "/æz/",
+          "fr": "comme, en tant que"
+        },
+        {
+          "en": "than",
+          "ipa": "/ðæn/",
+          "fr": "que (comparaison)"
+        },
+        {
+          "en": "that",
+          "ipa": "/ðæt/",
+          "fr": "que, ce, cela"
+        },
+        {
+          "en": "which",
+          "ipa": "/wɪtʃ/",
+          "fr": "lequel, qui, que"
+        },
+        {
+          "en": "who",
+          "ipa": "/huː/",
+          "fr": "qui"
+        },
+        {
+          "en": "whose",
+          "ipa": "/huːz/",
+          "fr": "dont, à qui"
+        },
+        {
+          "en": "what",
+          "ipa": "/wɒt/",
+          "fr": "quoi, ce que"
+        },
+        {
+          "en": "where",
+          "ipa": "/weə/",
+          "fr": "où"
+        },
+        {
+          "en": "why",
+          "ipa": "/waɪ/",
+          "fr": "pourquoi"
+        },
+        {
+          "en": "how",
+          "ipa": "/haʊ/",
+          "fr": "comment"
+        },
+        {
+          "en": "not",
+          "ipa": "/nɒt/",
+          "fr": "ne… pas"
+        },
+        {
+          "en": "no",
+          "ipa": "/nəʊ/",
+          "fr": "non, aucun"
+        },
+        {
+          "en": "yes",
+          "ipa": "/jes/",
+          "fr": "oui"
+        },
+        {
+          "en": "of",
+          "ipa": "/ɒv/",
+          "fr": "de"
+        },
+        {
+          "en": "to",
+          "ipa": "/tuː/",
+          "fr": "à, vers"
+        },
+        {
+          "en": "in",
+          "ipa": "/ɪn/",
+          "fr": "dans, en"
+        },
+        {
+          "en": "on",
+          "ipa": "/ɒn/",
+          "fr": "sur"
+        },
+        {
+          "en": "at",
+          "ipa": "/æt/",
+          "fr": "à"
+        },
+        {
+          "en": "for",
+          "ipa": "/fɔː/",
+          "fr": "pour, pendant"
+        },
+        {
+          "en": "with",
+          "ipa": "/wɪð/",
+          "fr": "avec"
+        },
+        {
+          "en": "from",
+          "ipa": "/frɒm/",
+          "fr": "de, depuis"
+        },
+        {
+          "en": "by",
+          "ipa": "/baɪ/",
+          "fr": "par, près de"
+        },
+        {
+          "en": "about",
+          "ipa": "/əˈbaʊt/",
+          "fr": "au sujet de, environ"
+        },
+        {
+          "en": "into",
+          "ipa": "/ˈɪntuː/",
+          "fr": "dans (mouvement)"
+        },
+        {
+          "en": "over",
+          "ipa": "/ˈəʊvə/",
+          "fr": "au-dessus de, plus de"
+        },
+        {
+          "en": "under",
+          "ipa": "/ˈʌndə/",
+          "fr": "sous"
+        },
+        {
+          "en": "between",
+          "ipa": "/bɪˈtwiːn/",
+          "fr": "entre"
+        },
+        {
+          "en": "during",
+          "ipa": "/ˈdjʊərɪŋ/",
+          "fr": "pendant"
+        },
+        {
+          "en": "without",
+          "ipa": "/wɪˈðaʊt/",
+          "fr": "sans"
+        },
+        {
+          "en": "against",
+          "ipa": "/əˈɡenst/",
+          "fr": "contre"
+        },
+        {
+          "en": "through",
+          "ipa": "/θruː/",
+          "fr": "à travers"
+        },
+        {
+          "en": "until",
+          "ipa": "/ənˈtɪl/",
+          "fr": "jusqu'à ce que"
+        },
+        {
+          "en": "unless",
+          "ipa": "/ənˈles/",
+          "fr": "à moins que"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "theme": "Pronoms, déterminants et quantifieurs",
+      "words": [
+        {
+          "en": "I",
+          "ipa": "/aɪ/",
+          "fr": "je"
+        },
+        {
+          "en": "you",
+          "ipa": "/juː/",
+          "fr": "tu, vous"
+        },
+        {
+          "en": "he",
+          "ipa": "/hiː/",
+          "fr": "il"
+        },
+        {
+          "en": "she",
+          "ipa": "/ʃiː/",
+          "fr": "elle"
+        },
+        {
+          "en": "it",
+          "ipa": "/ɪt/",
+          "fr": "il, elle (neutre)"
+        },
+        {
+          "en": "we",
+          "ipa": "/wiː/",
+          "fr": "nous"
+        },
+        {
+          "en": "they",
+          "ipa": "/ðeɪ/",
+          "fr": "ils, elles"
+        },
+        {
+          "en": "me",
+          "ipa": "/miː/",
+          "fr": "moi, me"
+        },
+        {
+          "en": "him",
+          "ipa": "/hɪm/",
+          "fr": "lui, le"
+        },
+        {
+          "en": "her",
+          "ipa": "/hɜː/",
+          "fr": "elle, la, son"
+        },
+        {
+          "en": "us",
+          "ipa": "/ʌs/",
+          "fr": "nous"
+        },
+        {
+          "en": "them",
+          "ipa": "/ðem/",
+          "fr": "eux, les"
+        },
+        {
+          "en": "my",
+          "ipa": "/maɪ/",
+          "fr": "mon, ma"
+        },
+        {
+          "en": "your",
+          "ipa": "/jɔː/",
+          "fr": "ton, votre"
+        },
+        {
+          "en": "his",
+          "ipa": "/hɪz/",
+          "fr": "son (à lui)"
+        },
+        {
+          "en": "its",
+          "ipa": "/ɪts/",
+          "fr": "son (neutre)"
+        },
+        {
+          "en": "our",
+          "ipa": "/ˈaʊə/",
+          "fr": "notre"
+        },
+        {
+          "en": "their",
+          "ipa": "/ðeə/",
+          "fr": "leur"
+        },
+        {
+          "en": "myself",
+          "ipa": "/maɪˈself/",
+          "fr": "moi-même"
+        },
+        {
+          "en": "yourself",
+          "ipa": "/jɔːˈself/",
+          "fr": "toi-même"
+        },
+        {
+          "en": "himself",
+          "ipa": "/hɪmˈself/",
+          "fr": "lui-même"
+        },
+        {
+          "en": "herself",
+          "ipa": "/hɜːˈself/",
+          "fr": "elle-même"
+        },
+        {
+          "en": "themselves",
+          "ipa": "/ðəmˈselvz/",
+          "fr": "eux-mêmes"
+        },
+        {
+          "en": "each other",
+          "ipa": "/ˌiːtʃ ˈʌðə/",
+          "fr": "l'un l'autre"
+        },
+        {
+          "en": "this",
+          "ipa": "/ðɪs/",
+          "fr": "ce, ceci"
+        },
+        {
+          "en": "these",
+          "ipa": "/ðiːz/",
+          "fr": "ces, ceux-ci"
+        },
+        {
+          "en": "those",
+          "ipa": "/ðəʊz/",
+          "fr": "ces, ceux-là"
+        },
+        {
+          "en": "some",
+          "ipa": "/sʌm/",
+          "fr": "quelques, du"
+        },
+        {
+          "en": "any",
+          "ipa": "/ˈeni/",
+          "fr": "n'importe quel, du"
+        },
+        {
+          "en": "all",
+          "ipa": "/ɔːl/",
+          "fr": "tout, tous"
+        },
+        {
+          "en": "both",
+          "ipa": "/bəʊθ/",
+          "fr": "les deux"
+        },
+        {
+          "en": "each",
+          "ipa": "/iːtʃ/",
+          "fr": "chaque"
+        },
+        {
+          "en": "every",
+          "ipa": "/ˈevri/",
+          "fr": "chaque, tous les"
+        },
+        {
+          "en": "few",
+          "ipa": "/fjuː/",
+          "fr": "peu de"
+        },
+        {
+          "en": "little",
+          "ipa": "/ˈlɪtl/",
+          "fr": "peu de (indénombrable)"
+        },
+        {
+          "en": "many",
+          "ipa": "/ˈmeni/",
+          "fr": "beaucoup de (dénombrable)"
+        },
+        {
+          "en": "much",
+          "ipa": "/mʌtʃ/",
+          "fr": "beaucoup de (indénombrable)"
+        },
+        {
+          "en": "more",
+          "ipa": "/mɔː/",
+          "fr": "plus, davantage"
+        },
+        {
+          "en": "most",
+          "ipa": "/məʊst/",
+          "fr": "la plupart"
+        },
+        {
+          "en": "less",
+          "ipa": "/les/",
+          "fr": "moins"
+        },
+        {
+          "en": "least",
+          "ipa": "/liːst/",
+          "fr": "le moins"
+        },
+        {
+          "en": "several",
+          "ipa": "/ˈsevrəl/",
+          "fr": "plusieurs"
+        },
+        {
+          "en": "enough",
+          "ipa": "/ɪˈnʌf/",
+          "fr": "assez"
+        },
+        {
+          "en": "other",
+          "ipa": "/ˈʌðə/",
+          "fr": "autre"
+        },
+        {
+          "en": "another",
+          "ipa": "/əˈnʌðə/",
+          "fr": "un autre"
+        },
+        {
+          "en": "nothing",
+          "ipa": "/ˈnʌθɪŋ/",
+          "fr": "rien"
+        },
+        {
+          "en": "something",
+          "ipa": "/ˈsʌmθɪŋ/",
+          "fr": "quelque chose"
+        },
+        {
+          "en": "everything",
+          "ipa": "/ˈevriθɪŋ/",
+          "fr": "tout"
+        },
+        {
+          "en": "someone",
+          "ipa": "/ˈsʌmwʌn/",
+          "fr": "quelqu'un"
+        },
+        {
+          "en": "everyone",
+          "ipa": "/ˈevriwʌn/",
+          "fr": "tout le monde"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "theme": "Verbes d'action fréquents (1)",
+      "words": [
+        {
+          "en": "be",
+          "ipa": "/biː/",
+          "fr": "être"
+        },
+        {
+          "en": "have",
+          "ipa": "/hæv/",
+          "fr": "avoir"
+        },
+        {
+          "en": "do",
+          "ipa": "/duː/",
+          "fr": "faire"
+        },
+        {
+          "en": "say",
+          "ipa": "/seɪ/",
+          "fr": "dire"
+        },
+        {
+          "en": "go",
+          "ipa": "/ɡəʊ/",
+          "fr": "aller"
+        },
+        {
+          "en": "get",
+          "ipa": "/ɡet/",
+          "fr": "obtenir, devenir"
+        },
+        {
+          "en": "make",
+          "ipa": "/meɪk/",
+          "fr": "faire, fabriquer"
+        },
+        {
+          "en": "take",
+          "ipa": "/teɪk/",
+          "fr": "prendre"
+        },
+        {
+          "en": "come",
+          "ipa": "/kʌm/",
+          "fr": "venir"
+        },
+        {
+          "en": "give",
+          "ipa": "/ɡɪv/",
+          "fr": "donner"
+        },
+        {
+          "en": "put",
+          "ipa": "/pʊt/",
+          "fr": "mettre"
+        },
+        {
+          "en": "keep",
+          "ipa": "/kiːp/",
+          "fr": "garder"
+        },
+        {
+          "en": "let",
+          "ipa": "/let/",
+          "fr": "laisser, permettre"
+        },
+        {
+          "en": "begin",
+          "ipa": "/bɪˈɡɪn/",
+          "fr": "commencer"
+        },
+        {
+          "en": "start",
+          "ipa": "/stɑːt/",
+          "fr": "démarrer"
+        },
+        {
+          "en": "stop",
+          "ipa": "/stɒp/",
+          "fr": "arrêter"
+        },
+        {
+          "en": "finish",
+          "ipa": "/ˈfɪnɪʃ/",
+          "fr": "finir"
+        },
+        {
+          "en": "end",
+          "ipa": "/end/",
+          "fr": "terminer, fin"
+        },
+        {
+          "en": "open",
+          "ipa": "/ˈəʊpən/",
+          "fr": "ouvrir"
+        },
+        {
+          "en": "close",
+          "ipa": "/kləʊz/",
+          "fr": "fermer"
+        },
+        {
+          "en": "bring",
+          "ipa": "/brɪŋ/",
+          "fr": "apporter"
+        },
+        {
+          "en": "carry",
+          "ipa": "/ˈkæri/",
+          "fr": "porter, transporter"
+        },
+        {
+          "en": "hold",
+          "ipa": "/həʊld/",
+          "fr": "tenir"
+        },
+        {
+          "en": "move",
+          "ipa": "/muːv/",
+          "fr": "bouger, déménager"
+        },
+        {
+          "en": "turn",
+          "ipa": "/tɜːn/",
+          "fr": "tourner"
+        },
+        {
+          "en": "run",
+          "ipa": "/rʌn/",
+          "fr": "courir, diriger"
+        },
+        {
+          "en": "walk",
+          "ipa": "/wɔːk/",
+          "fr": "marcher"
+        },
+        {
+          "en": "sit",
+          "ipa": "/sɪt/",
+          "fr": "s'asseoir"
+        },
+        {
+          "en": "stand",
+          "ipa": "/stænd/",
+          "fr": "être debout"
+        },
+        {
+          "en": "lie",
+          "ipa": "/laɪ/",
+          "fr": "s'allonger, mentir"
+        },
+        {
+          "en": "fall",
+          "ipa": "/fɔːl/",
+          "fr": "tomber"
+        },
+        {
+          "en": "rise",
+          "ipa": "/raɪz/",
+          "fr": "s'élever, monter"
+        },
+        {
+          "en": "jump",
+          "ipa": "/dʒʌmp/",
+          "fr": "sauter"
+        },
+        {
+          "en": "climb",
+          "ipa": "/klaɪm/",
+          "fr": "grimper"
+        },
+        {
+          "en": "push",
+          "ipa": "/pʊʃ/",
+          "fr": "pousser"
+        },
+        {
+          "en": "pull",
+          "ipa": "/pʊl/",
+          "fr": "tirer"
+        },
+        {
+          "en": "throw",
+          "ipa": "/θrəʊ/",
+          "fr": "lancer, jeter"
+        },
+        {
+          "en": "catch",
+          "ipa": "/kætʃ/",
+          "fr": "attraper"
+        },
+        {
+          "en": "hit",
+          "ipa": "/hɪt/",
+          "fr": "frapper"
+        },
+        {
+          "en": "break",
+          "ipa": "/breɪk/",
+          "fr": "casser"
+        },
+        {
+          "en": "build",
+          "ipa": "/bɪld/",
+          "fr": "construire"
+        },
+        {
+          "en": "cut",
+          "ipa": "/kʌt/",
+          "fr": "couper"
+        },
+        {
+          "en": "fix",
+          "ipa": "/fɪks/",
+          "fr": "réparer"
+        },
+        {
+          "en": "clean",
+          "ipa": "/kliːn/",
+          "fr": "nettoyer"
+        },
+        {
+          "en": "wash",
+          "ipa": "/wɒʃ/",
+          "fr": "laver"
+        },
+        {
+          "en": "fill",
+          "ipa": "/fɪl/",
+          "fr": "remplir"
+        },
+        {
+          "en": "add",
+          "ipa": "/æd/",
+          "fr": "ajouter"
+        },
+        {
+          "en": "remove",
+          "ipa": "/rɪˈmuːv/",
+          "fr": "enlever"
+        },
+        {
+          "en": "change",
+          "ipa": "/tʃeɪndʒ/",
+          "fr": "changer"
+        },
+        {
+          "en": "use",
+          "ipa": "/juːz/",
+          "fr": "utiliser"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "theme": "Verbes d'action fréquents (2)",
+      "words": [
+        {
+          "en": "work",
+          "ipa": "/wɜːk/",
+          "fr": "travailler"
+        },
+        {
+          "en": "play",
+          "ipa": "/pleɪ/",
+          "fr": "jouer"
+        },
+        {
+          "en": "live",
+          "ipa": "/lɪv/",
+          "fr": "vivre, habiter"
+        },
+        {
+          "en": "die",
+          "ipa": "/daɪ/",
+          "fr": "mourir"
+        },
+        {
+          "en": "eat",
+          "ipa": "/iːt/",
+          "fr": "manger"
+        },
+        {
+          "en": "drink",
+          "ipa": "/drɪŋk/",
+          "fr": "boire"
+        },
+        {
+          "en": "sleep",
+          "ipa": "/sliːp/",
+          "fr": "dormir"
+        },
+        {
+          "en": "wake",
+          "ipa": "/weɪk/",
+          "fr": "se réveiller"
+        },
+        {
+          "en": "wait",
+          "ipa": "/weɪt/",
+          "fr": "attendre"
+        },
+        {
+          "en": "try",
+          "ipa": "/traɪ/",
+          "fr": "essayer"
+        },
+        {
+          "en": "help",
+          "ipa": "/help/",
+          "fr": "aider"
+        },
+        {
+          "en": "need",
+          "ipa": "/niːd/",
+          "fr": "avoir besoin de"
+        },
+        {
+          "en": "want",
+          "ipa": "/wɒnt/",
+          "fr": "vouloir"
+        },
+        {
+          "en": "like",
+          "ipa": "/laɪk/",
+          "fr": "aimer bien"
+        },
+        {
+          "en": "love",
+          "ipa": "/lʌv/",
+          "fr": "aimer, adorer"
+        },
+        {
+          "en": "hate",
+          "ipa": "/heɪt/",
+          "fr": "détester"
+        },
+        {
+          "en": "prefer",
+          "ipa": "/prɪˈfɜː/",
+          "fr": "préférer"
+        },
+        {
+          "en": "choose",
+          "ipa": "/tʃuːz/",
+          "fr": "choisir"
+        },
+        {
+          "en": "decide",
+          "ipa": "/dɪˈsaɪd/",
+          "fr": "décider"
+        },
+        {
+          "en": "plan",
+          "ipa": "/plæn/",
+          "fr": "prévoir, plan"
+        },
+        {
+          "en": "buy",
+          "ipa": "/baɪ/",
+          "fr": "acheter"
+        },
+        {
+          "en": "sell",
+          "ipa": "/sel/",
+          "fr": "vendre"
+        },
+        {
+          "en": "pay",
+          "ipa": "/peɪ/",
+          "fr": "payer"
+        },
+        {
+          "en": "cost",
+          "ipa": "/kɒst/",
+          "fr": "coûter"
+        },
+        {
+          "en": "spend",
+          "ipa": "/spend/",
+          "fr": "dépenser, passer (du temps)"
+        },
+        {
+          "en": "save",
+          "ipa": "/seɪv/",
+          "fr": "économiser, sauver"
+        },
+        {
+          "en": "win",
+          "ipa": "/wɪn/",
+          "fr": "gagner"
+        },
+        {
+          "en": "lose",
+          "ipa": "/luːz/",
+          "fr": "perdre"
+        },
+        {
+          "en": "find",
+          "ipa": "/faɪnd/",
+          "fr": "trouver"
+        },
+        {
+          "en": "search",
+          "ipa": "/sɜːtʃ/",
+          "fr": "chercher, rechercher"
+        },
+        {
+          "en": "follow",
+          "ipa": "/ˈfɒləʊ/",
+          "fr": "suivre"
+        },
+        {
+          "en": "lead",
+          "ipa": "/liːd/",
+          "fr": "mener, diriger"
+        },
+        {
+          "en": "join",
+          "ipa": "/dʒɔɪn/",
+          "fr": "rejoindre, adhérer"
+        },
+        {
+          "en": "leave",
+          "ipa": "/liːv/",
+          "fr": "partir, laisser"
+        },
+        {
+          "en": "arrive",
+          "ipa": "/əˈraɪv/",
+          "fr": "arriver"
+        },
+        {
+          "en": "return",
+          "ipa": "/rɪˈtɜːn/",
+          "fr": "revenir, rendre"
+        },
+        {
+          "en": "stay",
+          "ipa": "/steɪ/",
+          "fr": "rester"
+        },
+        {
+          "en": "send",
+          "ipa": "/send/",
+          "fr": "envoyer"
+        },
+        {
+          "en": "receive",
+          "ipa": "/rɪˈsiːv/",
+          "fr": "recevoir"
+        },
+        {
+          "en": "share",
+          "ipa": "/ʃeə/",
+          "fr": "partager"
+        },
+        {
+          "en": "offer",
+          "ipa": "/ˈɒfə/",
+          "fr": "offrir, proposer"
+        },
+        {
+          "en": "accept",
+          "ipa": "/əkˈsept/",
+          "fr": "accepter"
+        },
+        {
+          "en": "refuse",
+          "ipa": "/rɪˈfjuːz/",
+          "fr": "refuser"
+        },
+        {
+          "en": "allow",
+          "ipa": "/əˈlaʊ/",
+          "fr": "autoriser"
+        },
+        {
+          "en": "prevent",
+          "ipa": "/prɪˈvent/",
+          "fr": "empêcher"
+        },
+        {
+          "en": "protect",
+          "ipa": "/prəˈtekt/",
+          "fr": "protéger"
+        },
+        {
+          "en": "attack",
+          "ipa": "/əˈtæk/",
+          "fr": "attaquer"
+        },
+        {
+          "en": "defend",
+          "ipa": "/dɪˈfend/",
+          "fr": "défendre"
+        },
+        {
+          "en": "kill",
+          "ipa": "/kɪl/",
+          "fr": "tuer"
+        },
+        {
+          "en": "escape",
+          "ipa": "/ɪˈskeɪp/",
+          "fr": "s'échapper"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "theme": "Verbes de pensée, de parole et de perception",
+      "words": [
+        {
+          "en": "think",
+          "ipa": "/θɪŋk/",
+          "fr": "penser"
+        },
+        {
+          "en": "know",
+          "ipa": "/nəʊ/",
+          "fr": "savoir, connaître"
+        },
+        {
+          "en": "understand",
+          "ipa": "/ˌʌndəˈstænd/",
+          "fr": "comprendre"
+        },
+        {
+          "en": "believe",
+          "ipa": "/bɪˈliːv/",
+          "fr": "croire"
+        },
+        {
+          "en": "remember",
+          "ipa": "/rɪˈmembə/",
+          "fr": "se souvenir"
+        },
+        {
+          "en": "forget",
+          "ipa": "/fəˈɡet/",
+          "fr": "oublier"
+        },
+        {
+          "en": "learn",
+          "ipa": "/lɜːn/",
+          "fr": "apprendre"
+        },
+        {
+          "en": "teach",
+          "ipa": "/tiːtʃ/",
+          "fr": "enseigner"
+        },
+        {
+          "en": "study",
+          "ipa": "/ˈstʌdi/",
+          "fr": "étudier"
+        },
+        {
+          "en": "read",
+          "ipa": "/riːd/",
+          "fr": "lire"
+        },
+        {
+          "en": "write",
+          "ipa": "/raɪt/",
+          "fr": "écrire"
+        },
+        {
+          "en": "speak",
+          "ipa": "/spiːk/",
+          "fr": "parler"
+        },
+        {
+          "en": "talk",
+          "ipa": "/tɔːk/",
+          "fr": "discuter"
+        },
+        {
+          "en": "tell",
+          "ipa": "/tel/",
+          "fr": "raconter, dire à"
+        },
+        {
+          "en": "ask",
+          "ipa": "/ɑːsk/",
+          "fr": "demander"
+        },
+        {
+          "en": "answer",
+          "ipa": "/ˈɑːnsə/",
+          "fr": "répondre, réponse"
+        },
+        {
+          "en": "reply",
+          "ipa": "/rɪˈplaɪ/",
+          "fr": "répondre"
+        },
+        {
+          "en": "explain",
+          "ipa": "/ɪkˈspleɪn/",
+          "fr": "expliquer"
+        },
+        {
+          "en": "describe",
+          "ipa": "/dɪˈskraɪb/",
+          "fr": "décrire"
+        },
+        {
+          "en": "mean",
+          "ipa": "/miːn/",
+          "fr": "signifier, vouloir dire"
+        },
+        {
+          "en": "suggest",
+          "ipa": "/səˈdʒest/",
+          "fr": "suggérer"
+        },
+        {
+          "en": "advise",
+          "ipa": "/ədˈvaɪz/",
+          "fr": "conseiller"
+        },
+        {
+          "en": "agree",
+          "ipa": "/əˈɡriː/",
+          "fr": "être d'accord"
+        },
+        {
+          "en": "disagree",
+          "ipa": "/ˌdɪsəˈɡriː/",
+          "fr": "ne pas être d'accord"
+        },
+        {
+          "en": "argue",
+          "ipa": "/ˈɑːɡjuː/",
+          "fr": "se disputer, soutenir"
+        },
+        {
+          "en": "discuss",
+          "ipa": "/dɪˈskʌs/",
+          "fr": "discuter de"
+        },
+        {
+          "en": "promise",
+          "ipa": "/ˈprɒmɪs/",
+          "fr": "promettre"
+        },
+        {
+          "en": "admit",
+          "ipa": "/ədˈmɪt/",
+          "fr": "admettre"
+        },
+        {
+          "en": "deny",
+          "ipa": "/dɪˈnaɪ/",
+          "fr": "nier"
+        },
+        {
+          "en": "repeat",
+          "ipa": "/rɪˈpiːt/",
+          "fr": "répéter"
+        },
+        {
+          "en": "mention",
+          "ipa": "/ˈmenʃn/",
+          "fr": "mentionner"
+        },
+        {
+          "en": "call",
+          "ipa": "/kɔːl/",
+          "fr": "appeler"
+        },
+        {
+          "en": "shout",
+          "ipa": "/ʃaʊt/",
+          "fr": "crier"
+        },
+        {
+          "en": "whisper",
+          "ipa": "/ˈwɪspə/",
+          "fr": "chuchoter"
+        },
+        {
+          "en": "listen",
+          "ipa": "/ˈlɪsn/",
+          "fr": "écouter"
+        },
+        {
+          "en": "hear",
+          "ipa": "/hɪə/",
+          "fr": "entendre"
+        },
+        {
+          "en": "see",
+          "ipa": "/siː/",
+          "fr": "voir"
+        },
+        {
+          "en": "look",
+          "ipa": "/lʊk/",
+          "fr": "regarder"
+        },
+        {
+          "en": "watch",
+          "ipa": "/wɒtʃ/",
+          "fr": "regarder (un écran)"
+        },
+        {
+          "en": "notice",
+          "ipa": "/ˈnəʊtɪs/",
+          "fr": "remarquer"
+        },
+        {
+          "en": "seem",
+          "ipa": "/siːm/",
+          "fr": "sembler"
+        },
+        {
+          "en": "appear",
+          "ipa": "/əˈpɪə/",
+          "fr": "apparaître, paraître"
+        },
+        {
+          "en": "feel",
+          "ipa": "/fiːl/",
+          "fr": "ressentir"
+        },
+        {
+          "en": "touch",
+          "ipa": "/tʌtʃ/",
+          "fr": "toucher"
+        },
+        {
+          "en": "smell",
+          "ipa": "/smel/",
+          "fr": "sentir, odeur"
+        },
+        {
+          "en": "taste",
+          "ipa": "/teɪst/",
+          "fr": "goûter, goût"
+        },
+        {
+          "en": "imagine",
+          "ipa": "/ɪˈmædʒɪn/",
+          "fr": "imaginer"
+        },
+        {
+          "en": "guess",
+          "ipa": "/ɡes/",
+          "fr": "deviner"
+        },
+        {
+          "en": "hope",
+          "ipa": "/həʊp/",
+          "fr": "espérer"
+        },
+        {
+          "en": "wish",
+          "ipa": "/wɪʃ/",
+          "fr": "souhaiter"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "theme": "Verbes à particule (phrasal verbs) indispensables",
+      "words": [
+        {
+          "en": "get up",
+          "ipa": "/ˌɡet ˈʌp/",
+          "fr": "se lever"
+        },
+        {
+          "en": "wake up",
+          "ipa": "/ˌweɪk ˈʌp/",
+          "fr": "se réveiller"
+        },
+        {
+          "en": "stand up",
+          "ipa": "/ˌstænd ˈʌp/",
+          "fr": "se mettre debout"
+        },
+        {
+          "en": "sit down",
+          "ipa": "/ˌsɪt ˈdaʊn/",
+          "fr": "s'asseoir"
+        },
+        {
+          "en": "go out",
+          "ipa": "/ˌɡəʊ ˈaʊt/",
+          "fr": "sortir"
+        },
+        {
+          "en": "come back",
+          "ipa": "/ˌkʌm ˈbæk/",
+          "fr": "revenir"
+        },
+        {
+          "en": "go back",
+          "ipa": "/ˌɡəʊ ˈbæk/",
+          "fr": "retourner"
+        },
+        {
+          "en": "come in",
+          "ipa": "/ˌkʌm ˈɪn/",
+          "fr": "entrer"
+        },
+        {
+          "en": "get in",
+          "ipa": "/ˌɡet ˈɪn/",
+          "fr": "monter (en voiture)"
+        },
+        {
+          "en": "get out",
+          "ipa": "/ˌɡet ˈaʊt/",
+          "fr": "sortir de"
+        },
+        {
+          "en": "get on",
+          "ipa": "/ˌɡet ˈɒn/",
+          "fr": "monter (bus, train)"
+        },
+        {
+          "en": "get off",
+          "ipa": "/ˌɡet ˈɒf/",
+          "fr": "descendre (bus, train)"
+        },
+        {
+          "en": "put on",
+          "ipa": "/ˌpʊt ˈɒn/",
+          "fr": "mettre (un vêtement)"
+        },
+        {
+          "en": "take off",
+          "ipa": "/ˌteɪk ˈɒf/",
+          "fr": "enlever, décoller"
+        },
+        {
+          "en": "turn on",
+          "ipa": "/ˌtɜːn ˈɒn/",
+          "fr": "allumer"
+        },
+        {
+          "en": "turn off",
+          "ipa": "/ˌtɜːn ˈɒf/",
+          "fr": "éteindre"
+        },
+        {
+          "en": "turn up",
+          "ipa": "/ˌtɜːn ˈʌp/",
+          "fr": "monter le volume"
+        },
+        {
+          "en": "turn down",
+          "ipa": "/ˌtɜːn ˈdaʊn/",
+          "fr": "baisser, refuser"
+        },
+        {
+          "en": "pick up",
+          "ipa": "/ˌpɪk ˈʌp/",
+          "fr": "ramasser, aller chercher"
+        },
+        {
+          "en": "give up",
+          "ipa": "/ˌɡɪv ˈʌp/",
+          "fr": "abandonner"
+        },
+        {
+          "en": "look for",
+          "ipa": "/ˈlʊk fɔː/",
+          "fr": "chercher"
+        },
+        {
+          "en": "look after",
+          "ipa": "/ˌlʊk ˈɑːftə/",
+          "fr": "s'occuper de"
+        },
+        {
+          "en": "look forward to",
+          "ipa": "/ˌlʊk ˈfɔːwəd tə/",
+          "fr": "attendre avec impatience"
+        },
+        {
+          "en": "find out",
+          "ipa": "/ˌfaɪnd ˈaʊt/",
+          "fr": "découvrir"
+        },
+        {
+          "en": "work out",
+          "ipa": "/ˌwɜːk ˈaʊt/",
+          "fr": "résoudre, s'entraîner"
+        },
+        {
+          "en": "carry on",
+          "ipa": "/ˌkæri ˈɒn/",
+          "fr": "continuer"
+        },
+        {
+          "en": "go on",
+          "ipa": "/ˌɡəʊ ˈɒn/",
+          "fr": "continuer, se passer"
+        },
+        {
+          "en": "grow up",
+          "ipa": "/ˌɡrəʊ ˈʌp/",
+          "fr": "grandir"
+        },
+        {
+          "en": "set up",
+          "ipa": "/ˌset ˈʌp/",
+          "fr": "mettre en place"
+        },
+        {
+          "en": "break down",
+          "ipa": "/ˌbreɪk ˈdaʊn/",
+          "fr": "tomber en panne"
+        },
+        {
+          "en": "fill in",
+          "ipa": "/ˌfɪl ˈɪn/",
+          "fr": "remplir (un formulaire)"
+        },
+        {
+          "en": "throw away",
+          "ipa": "/ˌθrəʊ əˈweɪ/",
+          "fr": "jeter"
+        },
+        {
+          "en": "put off",
+          "ipa": "/ˌpʊt ˈɒf/",
+          "fr": "reporter"
+        },
+        {
+          "en": "call back",
+          "ipa": "/ˌkɔːl ˈbæk/",
+          "fr": "rappeler"
+        },
+        {
+          "en": "hang up",
+          "ipa": "/ˌhæŋ ˈʌp/",
+          "fr": "raccrocher"
+        },
+        {
+          "en": "take care of",
+          "ipa": "/ˌteɪk ˈkeər əv/",
+          "fr": "prendre soin de"
+        },
+        {
+          "en": "run out of",
+          "ipa": "/ˌrʌn ˈaʊt əv/",
+          "fr": "être à court de"
+        },
+        {
+          "en": "get along",
+          "ipa": "/ˌɡet əˈlɒŋ/",
+          "fr": "bien s'entendre"
+        },
+        {
+          "en": "show up",
+          "ipa": "/ˌʃəʊ ˈʌp/",
+          "fr": "se pointer, arriver"
+        },
+        {
+          "en": "check in",
+          "ipa": "/ˌtʃek ˈɪn/",
+          "fr": "s'enregistrer"
+        },
+        {
+          "en": "check out",
+          "ipa": "/ˌtʃek ˈaʊt/",
+          "fr": "régler la note, quitter"
+        },
+        {
+          "en": "sign up",
+          "ipa": "/ˌsaɪn ˈʌp/",
+          "fr": "s'inscrire"
+        },
+        {
+          "en": "log in",
+          "ipa": "/ˌlɒɡ ˈɪn/",
+          "fr": "se connecter"
+        },
+        {
+          "en": "switch off",
+          "ipa": "/ˌswɪtʃ ˈɒf/",
+          "fr": "éteindre"
+        },
+        {
+          "en": "try on",
+          "ipa": "/ˌtraɪ ˈɒn/",
+          "fr": "essayer (un vêtement)"
+        },
+        {
+          "en": "put away",
+          "ipa": "/ˌpʊt əˈweɪ/",
+          "fr": "ranger"
+        },
+        {
+          "en": "clean up",
+          "ipa": "/ˌkliːn ˈʌp/",
+          "fr": "nettoyer"
+        },
+        {
+          "en": "bring up",
+          "ipa": "/ˌbrɪŋ ˈʌp/",
+          "fr": "élever, aborder (un sujet)"
+        },
+        {
+          "en": "point out",
+          "ipa": "/ˌpɔɪnt ˈaʊt/",
+          "fr": "signaler"
+        },
+        {
+          "en": "end up",
+          "ipa": "/ˌend ˈʌp/",
+          "fr": "finir par"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "theme": "La famille et les relations",
+      "words": [
+        {
+          "en": "family",
+          "ipa": "/ˈfæməli/",
+          "fr": "famille"
+        },
+        {
+          "en": "parents",
+          "ipa": "/ˈpeərənts/",
+          "fr": "parents"
+        },
+        {
+          "en": "father",
+          "ipa": "/ˈfɑːðə/",
+          "fr": "père"
+        },
+        {
+          "en": "mother",
+          "ipa": "/ˈmʌðə/",
+          "fr": "mère"
+        },
+        {
+          "en": "dad",
+          "ipa": "/dæd/",
+          "fr": "papa"
+        },
+        {
+          "en": "mum",
+          "ipa": "/mʌm/",
+          "fr": "maman"
+        },
+        {
+          "en": "son",
+          "ipa": "/sʌn/",
+          "fr": "fils"
+        },
+        {
+          "en": "daughter",
+          "ipa": "/ˈdɔːtə/",
+          "fr": "fille (filiation)"
+        },
+        {
+          "en": "child",
+          "ipa": "/tʃaɪld/",
+          "fr": "enfant"
+        },
+        {
+          "en": "children",
+          "ipa": "/ˈtʃɪldrən/",
+          "fr": "enfants"
+        },
+        {
+          "en": "baby",
+          "ipa": "/ˈbeɪbi/",
+          "fr": "bébé"
+        },
+        {
+          "en": "brother",
+          "ipa": "/ˈbrʌðə/",
+          "fr": "frère"
+        },
+        {
+          "en": "sister",
+          "ipa": "/ˈsɪstə/",
+          "fr": "sœur"
+        },
+        {
+          "en": "grandfather",
+          "ipa": "/ˈɡrænfɑːðə/",
+          "fr": "grand-père"
+        },
+        {
+          "en": "grandmother",
+          "ipa": "/ˈɡrænmʌðə/",
+          "fr": "grand-mère"
+        },
+        {
+          "en": "grandson",
+          "ipa": "/ˈɡrænsʌn/",
+          "fr": "petit-fils"
+        },
+        {
+          "en": "granddaughter",
+          "ipa": "/ˈɡrændɔːtə/",
+          "fr": "petite-fille"
+        },
+        {
+          "en": "uncle",
+          "ipa": "/ˈʌŋkl/",
+          "fr": "oncle"
+        },
+        {
+          "en": "aunt",
+          "ipa": "/ɑːnt/",
+          "fr": "tante"
+        },
+        {
+          "en": "cousin",
+          "ipa": "/ˈkʌzn/",
+          "fr": "cousin, cousine"
+        },
+        {
+          "en": "nephew",
+          "ipa": "/ˈnefjuː/",
+          "fr": "neveu"
+        },
+        {
+          "en": "niece",
+          "ipa": "/niːs/",
+          "fr": "nièce"
+        },
+        {
+          "en": "husband",
+          "ipa": "/ˈhʌzbənd/",
+          "fr": "mari"
+        },
+        {
+          "en": "wife",
+          "ipa": "/waɪf/",
+          "fr": "épouse"
+        },
+        {
+          "en": "partner",
+          "ipa": "/ˈpɑːtnə/",
+          "fr": "partenaire, conjoint"
+        },
+        {
+          "en": "couple",
+          "ipa": "/ˈkʌpl/",
+          "fr": "couple"
+        },
+        {
+          "en": "marriage",
+          "ipa": "/ˈmærɪdʒ/",
+          "fr": "mariage (union)"
+        },
+        {
+          "en": "wedding",
+          "ipa": "/ˈwedɪŋ/",
+          "fr": "mariage (cérémonie)"
+        },
+        {
+          "en": "divorce",
+          "ipa": "/dɪˈvɔːs/",
+          "fr": "divorce"
+        },
+        {
+          "en": "relative",
+          "ipa": "/ˈrelətɪv/",
+          "fr": "parent (de la famille)"
+        },
+        {
+          "en": "friend",
+          "ipa": "/frend/",
+          "fr": "ami"
+        },
+        {
+          "en": "friendship",
+          "ipa": "/ˈfrendʃɪp/",
+          "fr": "amitié"
+        },
+        {
+          "en": "neighbour",
+          "ipa": "/ˈneɪbə/",
+          "fr": "voisin"
+        },
+        {
+          "en": "guest",
+          "ipa": "/ɡest/",
+          "fr": "invité"
+        },
+        {
+          "en": "boyfriend",
+          "ipa": "/ˈbɔɪfrend/",
+          "fr": "petit ami"
+        },
+        {
+          "en": "girlfriend",
+          "ipa": "/ˈɡɜːlfrend/",
+          "fr": "petite amie"
+        },
+        {
+          "en": "man",
+          "ipa": "/mæn/",
+          "fr": "homme"
+        },
+        {
+          "en": "woman",
+          "ipa": "/ˈwʊmən/",
+          "fr": "femme"
+        },
+        {
+          "en": "boy",
+          "ipa": "/bɔɪ/",
+          "fr": "garçon"
+        },
+        {
+          "en": "girl",
+          "ipa": "/ɡɜːl/",
+          "fr": "fille"
+        },
+        {
+          "en": "people",
+          "ipa": "/ˈpiːpl/",
+          "fr": "gens"
+        },
+        {
+          "en": "person",
+          "ipa": "/ˈpɜːsn/",
+          "fr": "personne"
+        },
+        {
+          "en": "adult",
+          "ipa": "/ˈædʌlt/",
+          "fr": "adulte"
+        },
+        {
+          "en": "teenager",
+          "ipa": "/ˈtiːneɪdʒə/",
+          "fr": "adolescent"
+        },
+        {
+          "en": "kid",
+          "ipa": "/kɪd/",
+          "fr": "gamin, gosse"
+        },
+        {
+          "en": "twin",
+          "ipa": "/twɪn/",
+          "fr": "jumeau"
+        },
+        {
+          "en": "generation",
+          "ipa": "/ˌdʒenəˈreɪʃn/",
+          "fr": "génération"
+        },
+        {
+          "en": "home",
+          "ipa": "/həʊm/",
+          "fr": "foyer, chez-soi"
+        },
+        {
+          "en": "relationship",
+          "ipa": "/rɪˈleɪʃnʃɪp/",
+          "fr": "relation"
+        },
+        {
+          "en": "birth",
+          "ipa": "/bɜːθ/",
+          "fr": "naissance"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "theme": "Le corps humain",
+      "words": [
+        {
+          "en": "body",
+          "ipa": "/ˈbɒdi/",
+          "fr": "corps"
+        },
+        {
+          "en": "head",
+          "ipa": "/hed/",
+          "fr": "tête"
+        },
+        {
+          "en": "hair",
+          "ipa": "/heə/",
+          "fr": "cheveux"
+        },
+        {
+          "en": "face",
+          "ipa": "/feɪs/",
+          "fr": "visage"
+        },
+        {
+          "en": "eye",
+          "ipa": "/aɪ/",
+          "fr": "œil"
+        },
+        {
+          "en": "ear",
+          "ipa": "/ɪə/",
+          "fr": "oreille"
+        },
+        {
+          "en": "nose",
+          "ipa": "/nəʊz/",
+          "fr": "nez"
+        },
+        {
+          "en": "mouth",
+          "ipa": "/maʊθ/",
+          "fr": "bouche"
+        },
+        {
+          "en": "lip",
+          "ipa": "/lɪp/",
+          "fr": "lèvre"
+        },
+        {
+          "en": "tooth",
+          "ipa": "/tuːθ/",
+          "fr": "dent"
+        },
+        {
+          "en": "teeth",
+          "ipa": "/tiːθ/",
+          "fr": "dents"
+        },
+        {
+          "en": "tongue",
+          "ipa": "/tʌŋ/",
+          "fr": "langue"
+        },
+        {
+          "en": "neck",
+          "ipa": "/nek/",
+          "fr": "cou"
+        },
+        {
+          "en": "throat",
+          "ipa": "/θrəʊt/",
+          "fr": "gorge"
+        },
+        {
+          "en": "shoulder",
+          "ipa": "/ˈʃəʊldə/",
+          "fr": "épaule"
+        },
+        {
+          "en": "arm",
+          "ipa": "/ɑːm/",
+          "fr": "bras"
+        },
+        {
+          "en": "elbow",
+          "ipa": "/ˈelbəʊ/",
+          "fr": "coude"
+        },
+        {
+          "en": "hand",
+          "ipa": "/hænd/",
+          "fr": "main"
+        },
+        {
+          "en": "finger",
+          "ipa": "/ˈfɪŋɡə/",
+          "fr": "doigt"
+        },
+        {
+          "en": "thumb",
+          "ipa": "/θʌm/",
+          "fr": "pouce"
+        },
+        {
+          "en": "nail",
+          "ipa": "/neɪl/",
+          "fr": "ongle"
+        },
+        {
+          "en": "chest",
+          "ipa": "/tʃest/",
+          "fr": "poitrine"
+        },
+        {
+          "en": "back",
+          "ipa": "/bæk/",
+          "fr": "dos"
+        },
+        {
+          "en": "stomach",
+          "ipa": "/ˈstʌmək/",
+          "fr": "estomac, ventre"
+        },
+        {
+          "en": "waist",
+          "ipa": "/weɪst/",
+          "fr": "taille (du corps)"
+        },
+        {
+          "en": "hip",
+          "ipa": "/hɪp/",
+          "fr": "hanche"
+        },
+        {
+          "en": "leg",
+          "ipa": "/leɡ/",
+          "fr": "jambe"
+        },
+        {
+          "en": "knee",
+          "ipa": "/niː/",
+          "fr": "genou"
+        },
+        {
+          "en": "foot",
+          "ipa": "/fʊt/",
+          "fr": "pied"
+        },
+        {
+          "en": "feet",
+          "ipa": "/fiːt/",
+          "fr": "pieds"
+        },
+        {
+          "en": "toe",
+          "ipa": "/təʊ/",
+          "fr": "orteil"
+        },
+        {
+          "en": "ankle",
+          "ipa": "/ˈæŋkl/",
+          "fr": "cheville"
+        },
+        {
+          "en": "skin",
+          "ipa": "/skɪn/",
+          "fr": "peau"
+        },
+        {
+          "en": "bone",
+          "ipa": "/bəʊn/",
+          "fr": "os"
+        },
+        {
+          "en": "muscle",
+          "ipa": "/ˈmʌsl/",
+          "fr": "muscle"
+        },
+        {
+          "en": "blood",
+          "ipa": "/blʌd/",
+          "fr": "sang"
+        },
+        {
+          "en": "heart",
+          "ipa": "/hɑːt/",
+          "fr": "cœur"
+        },
+        {
+          "en": "brain",
+          "ipa": "/breɪn/",
+          "fr": "cerveau"
+        },
+        {
+          "en": "lung",
+          "ipa": "/lʌŋ/",
+          "fr": "poumon"
+        },
+        {
+          "en": "liver",
+          "ipa": "/ˈlɪvə/",
+          "fr": "foie"
+        },
+        {
+          "en": "kidney",
+          "ipa": "/ˈkɪdni/",
+          "fr": "rein"
+        },
+        {
+          "en": "nerve",
+          "ipa": "/nɜːv/",
+          "fr": "nerf"
+        },
+        {
+          "en": "voice",
+          "ipa": "/vɔɪs/",
+          "fr": "voix"
+        },
+        {
+          "en": "breath",
+          "ipa": "/breθ/",
+          "fr": "souffle, haleine"
+        },
+        {
+          "en": "chin",
+          "ipa": "/tʃɪn/",
+          "fr": "menton"
+        },
+        {
+          "en": "cheek",
+          "ipa": "/tʃiːk/",
+          "fr": "joue"
+        },
+        {
+          "en": "forehead",
+          "ipa": "/ˈfɔːhed/",
+          "fr": "front"
+        },
+        {
+          "en": "eyebrow",
+          "ipa": "/ˈaɪbraʊ/",
+          "fr": "sourcil"
+        },
+        {
+          "en": "beard",
+          "ipa": "/bɪəd/",
+          "fr": "barbe"
+        },
+        {
+          "en": "wrist",
+          "ipa": "/rɪst/",
+          "fr": "poignet"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "theme": "La santé et la médecine",
+      "words": [
+        {
+          "en": "health",
+          "ipa": "/helθ/",
+          "fr": "santé"
+        },
+        {
+          "en": "doctor",
+          "ipa": "/ˈdɒktə/",
+          "fr": "médecin"
+        },
+        {
+          "en": "nurse",
+          "ipa": "/nɜːs/",
+          "fr": "infirmier, infirmière"
+        },
+        {
+          "en": "patient",
+          "ipa": "/ˈpeɪʃnt/",
+          "fr": "patient"
+        },
+        {
+          "en": "hospital",
+          "ipa": "/ˈhɒspɪtl/",
+          "fr": "hôpital"
+        },
+        {
+          "en": "clinic",
+          "ipa": "/ˈklɪnɪk/",
+          "fr": "clinique"
+        },
+        {
+          "en": "medicine",
+          "ipa": "/ˈmedsn/",
+          "fr": "médicament, médecine"
+        },
+        {
+          "en": "drug",
+          "ipa": "/drʌɡ/",
+          "fr": "médicament, drogue"
+        },
+        {
+          "en": "pill",
+          "ipa": "/pɪl/",
+          "fr": "comprimé"
+        },
+        {
+          "en": "treatment",
+          "ipa": "/ˈtriːtmənt/",
+          "fr": "traitement"
+        },
+        {
+          "en": "cure",
+          "ipa": "/kjʊə/",
+          "fr": "guérir, remède"
+        },
+        {
+          "en": "disease",
+          "ipa": "/dɪˈziːz/",
+          "fr": "maladie (grave)"
+        },
+        {
+          "en": "illness",
+          "ipa": "/ˈɪlnəs/",
+          "fr": "maladie"
+        },
+        {
+          "en": "pain",
+          "ipa": "/peɪn/",
+          "fr": "douleur"
+        },
+        {
+          "en": "ache",
+          "ipa": "/eɪk/",
+          "fr": "douleur sourde"
+        },
+        {
+          "en": "headache",
+          "ipa": "/ˈhedeɪk/",
+          "fr": "mal de tête"
+        },
+        {
+          "en": "fever",
+          "ipa": "/ˈfiːvə/",
+          "fr": "fièvre"
+        },
+        {
+          "en": "cold",
+          "ipa": "/kəʊld/",
+          "fr": "rhume"
+        },
+        {
+          "en": "cough",
+          "ipa": "/kɒf/",
+          "fr": "toux, tousser"
+        },
+        {
+          "en": "flu",
+          "ipa": "/fluː/",
+          "fr": "grippe"
+        },
+        {
+          "en": "injury",
+          "ipa": "/ˈɪndʒəri/",
+          "fr": "blessure"
+        },
+        {
+          "en": "wound",
+          "ipa": "/wuːnd/",
+          "fr": "plaie"
+        },
+        {
+          "en": "blood pressure",
+          "ipa": "/ˈblʌd ˌpreʃə/",
+          "fr": "tension artérielle"
+        },
+        {
+          "en": "operation",
+          "ipa": "/ˌɒpəˈreɪʃn/",
+          "fr": "opération"
+        },
+        {
+          "en": "surgery",
+          "ipa": "/ˈsɜːdʒəri/",
+          "fr": "chirurgie, cabinet"
+        },
+        {
+          "en": "emergency",
+          "ipa": "/ɪˈmɜːdʒənsi/",
+          "fr": "urgence"
+        },
+        {
+          "en": "ambulance",
+          "ipa": "/ˈæmbjələns/",
+          "fr": "ambulance"
+        },
+        {
+          "en": "accident",
+          "ipa": "/ˈæksɪdənt/",
+          "fr": "accident"
+        },
+        {
+          "en": "appointment",
+          "ipa": "/əˈpɔɪntmənt/",
+          "fr": "rendez-vous"
+        },
+        {
+          "en": "prescription",
+          "ipa": "/prɪˈskrɪpʃn/",
+          "fr": "ordonnance"
+        },
+        {
+          "en": "pharmacy",
+          "ipa": "/ˈfɑːməsi/",
+          "fr": "pharmacie"
+        },
+        {
+          "en": "dentist",
+          "ipa": "/ˈdentɪst/",
+          "fr": "dentiste"
+        },
+        {
+          "en": "test",
+          "ipa": "/test/",
+          "fr": "analyse, test"
+        },
+        {
+          "en": "result",
+          "ipa": "/rɪˈzʌlt/",
+          "fr": "résultat"
+        },
+        {
+          "en": "symptom",
+          "ipa": "/ˈsɪmptəm/",
+          "fr": "symptôme"
+        },
+        {
+          "en": "infection",
+          "ipa": "/ɪnˈfekʃn/",
+          "fr": "infection"
+        },
+        {
+          "en": "virus",
+          "ipa": "/ˈvaɪrəs/",
+          "fr": "virus"
+        },
+        {
+          "en": "vaccine",
+          "ipa": "/ˈvæksiːn/",
+          "fr": "vaccin"
+        },
+        {
+          "en": "allergy",
+          "ipa": "/ˈælədʒi/",
+          "fr": "allergie"
+        },
+        {
+          "en": "diet",
+          "ipa": "/ˈdaɪət/",
+          "fr": "régime, alimentation"
+        },
+        {
+          "en": "exercise",
+          "ipa": "/ˈeksəsaɪz/",
+          "fr": "exercice"
+        },
+        {
+          "en": "rest",
+          "ipa": "/rest/",
+          "fr": "repos"
+        },
+        {
+          "en": "recovery",
+          "ipa": "/rɪˈkʌvəri/",
+          "fr": "rétablissement"
+        },
+        {
+          "en": "hurt",
+          "ipa": "/hɜːt/",
+          "fr": "faire mal, blesser"
+        },
+        {
+          "en": "heal",
+          "ipa": "/hiːl/",
+          "fr": "guérir"
+        },
+        {
+          "en": "sick",
+          "ipa": "/sɪk/",
+          "fr": "malade"
+        },
+        {
+          "en": "healthy",
+          "ipa": "/ˈhelθi/",
+          "fr": "en bonne santé"
+        },
+        {
+          "en": "tired",
+          "ipa": "/ˈtaɪəd/",
+          "fr": "fatigué"
+        },
+        {
+          "en": "stress",
+          "ipa": "/stres/",
+          "fr": "stress"
+        },
+        {
+          "en": "care",
+          "ipa": "/keə/",
+          "fr": "soin, s'occuper"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "theme": "Les vêtements et l'apparence",
+      "words": [
+        {
+          "en": "clothes",
+          "ipa": "/kləʊðz/",
+          "fr": "vêtements"
+        },
+        {
+          "en": "shirt",
+          "ipa": "/ʃɜːt/",
+          "fr": "chemise"
+        },
+        {
+          "en": "T-shirt",
+          "ipa": "/ˈtiː ʃɜːt/",
+          "fr": "tee-shirt"
+        },
+        {
+          "en": "trousers",
+          "ipa": "/ˈtraʊzəz/",
+          "fr": "pantalon"
+        },
+        {
+          "en": "jeans",
+          "ipa": "/dʒiːnz/",
+          "fr": "jean"
+        },
+        {
+          "en": "skirt",
+          "ipa": "/skɜːt/",
+          "fr": "jupe"
+        },
+        {
+          "en": "dress",
+          "ipa": "/dres/",
+          "fr": "robe"
+        },
+        {
+          "en": "suit",
+          "ipa": "/suːt/",
+          "fr": "costume, tailleur"
+        },
+        {
+          "en": "jacket",
+          "ipa": "/ˈdʒækɪt/",
+          "fr": "veste"
+        },
+        {
+          "en": "coat",
+          "ipa": "/kəʊt/",
+          "fr": "manteau"
+        },
+        {
+          "en": "sweater",
+          "ipa": "/ˈswetə/",
+          "fr": "pull"
+        },
+        {
+          "en": "jumper",
+          "ipa": "/ˈdʒʌmpə/",
+          "fr": "pull (GB)"
+        },
+        {
+          "en": "shorts",
+          "ipa": "/ʃɔːts/",
+          "fr": "short"
+        },
+        {
+          "en": "socks",
+          "ipa": "/sɒks/",
+          "fr": "chaussettes"
+        },
+        {
+          "en": "shoes",
+          "ipa": "/ʃuːz/",
+          "fr": "chaussures"
+        },
+        {
+          "en": "boots",
+          "ipa": "/buːts/",
+          "fr": "bottes"
+        },
+        {
+          "en": "trainers",
+          "ipa": "/ˈtreɪnəz/",
+          "fr": "baskets"
+        },
+        {
+          "en": "sandals",
+          "ipa": "/ˈsændlz/",
+          "fr": "sandales"
+        },
+        {
+          "en": "hat",
+          "ipa": "/hæt/",
+          "fr": "chapeau"
+        },
+        {
+          "en": "cap",
+          "ipa": "/kæp/",
+          "fr": "casquette"
+        },
+        {
+          "en": "scarf",
+          "ipa": "/skɑːf/",
+          "fr": "écharpe, foulard"
+        },
+        {
+          "en": "gloves",
+          "ipa": "/ɡlʌvz/",
+          "fr": "gants"
+        },
+        {
+          "en": "belt",
+          "ipa": "/belt/",
+          "fr": "ceinture"
+        },
+        {
+          "en": "tie",
+          "ipa": "/taɪ/",
+          "fr": "cravate, attacher"
+        },
+        {
+          "en": "pocket",
+          "ipa": "/ˈpɒkɪt/",
+          "fr": "poche"
+        },
+        {
+          "en": "button",
+          "ipa": "/ˈbʌtn/",
+          "fr": "bouton"
+        },
+        {
+          "en": "zip",
+          "ipa": "/zɪp/",
+          "fr": "fermeture éclair"
+        },
+        {
+          "en": "sleeve",
+          "ipa": "/sliːv/",
+          "fr": "manche"
+        },
+        {
+          "en": "collar",
+          "ipa": "/ˈkɒlə/",
+          "fr": "col"
+        },
+        {
+          "en": "size",
+          "ipa": "/saɪz/",
+          "fr": "taille (vêtement)"
+        },
+        {
+          "en": "fashion",
+          "ipa": "/ˈfæʃn/",
+          "fr": "mode"
+        },
+        {
+          "en": "style",
+          "ipa": "/staɪl/",
+          "fr": "style"
+        },
+        {
+          "en": "uniform",
+          "ipa": "/ˈjuːnɪfɔːm/",
+          "fr": "uniforme"
+        },
+        {
+          "en": "underwear",
+          "ipa": "/ˈʌndəweə/",
+          "fr": "sous-vêtements"
+        },
+        {
+          "en": "pyjamas",
+          "ipa": "/pəˈdʒɑːməz/",
+          "fr": "pyjama"
+        },
+        {
+          "en": "swimsuit",
+          "ipa": "/ˈswɪmsuːt/",
+          "fr": "maillot de bain"
+        },
+        {
+          "en": "glasses",
+          "ipa": "/ˈɡlɑːsɪz/",
+          "fr": "lunettes"
+        },
+        {
+          "en": "sunglasses",
+          "ipa": "/ˈsʌnɡlɑːsɪz/",
+          "fr": "lunettes de soleil"
+        },
+        {
+          "en": "jewellery",
+          "ipa": "/ˈdʒuːəlri/",
+          "fr": "bijoux"
+        },
+        {
+          "en": "ring",
+          "ipa": "/rɪŋ/",
+          "fr": "bague, sonner"
+        },
+        {
+          "en": "necklace",
+          "ipa": "/ˈnekləs/",
+          "fr": "collier"
+        },
+        {
+          "en": "bag",
+          "ipa": "/bæɡ/",
+          "fr": "sac"
+        },
+        {
+          "en": "handbag",
+          "ipa": "/ˈhændbæɡ/",
+          "fr": "sac à main"
+        },
+        {
+          "en": "wallet",
+          "ipa": "/ˈwɒlɪt/",
+          "fr": "portefeuille"
+        },
+        {
+          "en": "umbrella",
+          "ipa": "/ʌmˈbrelə/",
+          "fr": "parapluie"
+        },
+        {
+          "en": "wear",
+          "ipa": "/weə/",
+          "fr": "porter (un vêtement)"
+        },
+        {
+          "en": "dressed",
+          "ipa": "/drest/",
+          "fr": "habillé"
+        },
+        {
+          "en": "tight",
+          "ipa": "/taɪt/",
+          "fr": "serré"
+        },
+        {
+          "en": "loose",
+          "ipa": "/luːs/",
+          "fr": "ample, lâche"
+        },
+        {
+          "en": "smart",
+          "ipa": "/smɑːt/",
+          "fr": "élégant, intelligent"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "theme": "La nourriture et les boissons",
+      "words": [
+        {
+          "en": "food",
+          "ipa": "/fuːd/",
+          "fr": "nourriture"
+        },
+        {
+          "en": "bread",
+          "ipa": "/bred/",
+          "fr": "pain"
+        },
+        {
+          "en": "butter",
+          "ipa": "/ˈbʌtə/",
+          "fr": "beurre"
+        },
+        {
+          "en": "cheese",
+          "ipa": "/tʃiːz/",
+          "fr": "fromage"
+        },
+        {
+          "en": "milk",
+          "ipa": "/mɪlk/",
+          "fr": "lait"
+        },
+        {
+          "en": "egg",
+          "ipa": "/eɡ/",
+          "fr": "œuf"
+        },
+        {
+          "en": "meat",
+          "ipa": "/miːt/",
+          "fr": "viande"
+        },
+        {
+          "en": "beef",
+          "ipa": "/biːf/",
+          "fr": "bœuf"
+        },
+        {
+          "en": "pork",
+          "ipa": "/pɔːk/",
+          "fr": "porc"
+        },
+        {
+          "en": "chicken",
+          "ipa": "/ˈtʃɪkɪn/",
+          "fr": "poulet"
+        },
+        {
+          "en": "fish",
+          "ipa": "/fɪʃ/",
+          "fr": "poisson"
+        },
+        {
+          "en": "rice",
+          "ipa": "/raɪs/",
+          "fr": "riz"
+        },
+        {
+          "en": "pasta",
+          "ipa": "/ˈpæstə/",
+          "fr": "pâtes"
+        },
+        {
+          "en": "potato",
+          "ipa": "/pəˈteɪtəʊ/",
+          "fr": "pomme de terre"
+        },
+        {
+          "en": "tomato",
+          "ipa": "/təˈmɑːtəʊ/",
+          "fr": "tomate"
+        },
+        {
+          "en": "onion",
+          "ipa": "/ˈʌnjən/",
+          "fr": "oignon"
+        },
+        {
+          "en": "carrot",
+          "ipa": "/ˈkærət/",
+          "fr": "carotte"
+        },
+        {
+          "en": "salad",
+          "ipa": "/ˈsæləd/",
+          "fr": "salade"
+        },
+        {
+          "en": "vegetable",
+          "ipa": "/ˈvedʒtəbl/",
+          "fr": "légume"
+        },
+        {
+          "en": "fruit",
+          "ipa": "/fruːt/",
+          "fr": "fruit"
+        },
+        {
+          "en": "apple",
+          "ipa": "/ˈæpl/",
+          "fr": "pomme"
+        },
+        {
+          "en": "banana",
+          "ipa": "/bəˈnɑːnə/",
+          "fr": "banane"
+        },
+        {
+          "en": "orange",
+          "ipa": "/ˈɒrɪndʒ/",
+          "fr": "orange"
+        },
+        {
+          "en": "lemon",
+          "ipa": "/ˈlemən/",
+          "fr": "citron"
+        },
+        {
+          "en": "strawberry",
+          "ipa": "/ˈstrɔːbəri/",
+          "fr": "fraise"
+        },
+        {
+          "en": "grape",
+          "ipa": "/ɡreɪp/",
+          "fr": "raisin"
+        },
+        {
+          "en": "sugar",
+          "ipa": "/ˈʃʊɡə/",
+          "fr": "sucre"
+        },
+        {
+          "en": "salt",
+          "ipa": "/sɔːlt/",
+          "fr": "sel"
+        },
+        {
+          "en": "pepper",
+          "ipa": "/ˈpepə/",
+          "fr": "poivre"
+        },
+        {
+          "en": "oil",
+          "ipa": "/ɔɪl/",
+          "fr": "huile"
+        },
+        {
+          "en": "sauce",
+          "ipa": "/sɔːs/",
+          "fr": "sauce"
+        },
+        {
+          "en": "soup",
+          "ipa": "/suːp/",
+          "fr": "soupe"
+        },
+        {
+          "en": "cake",
+          "ipa": "/keɪk/",
+          "fr": "gâteau"
+        },
+        {
+          "en": "biscuit",
+          "ipa": "/ˈbɪskɪt/",
+          "fr": "biscuit"
+        },
+        {
+          "en": "chocolate",
+          "ipa": "/ˈtʃɒklət/",
+          "fr": "chocolat"
+        },
+        {
+          "en": "ice cream",
+          "ipa": "/ˈaɪs kriːm/",
+          "fr": "glace"
+        },
+        {
+          "en": "sandwich",
+          "ipa": "/ˈsænwɪdʒ/",
+          "fr": "sandwich"
+        },
+        {
+          "en": "breakfast",
+          "ipa": "/ˈbrekfəst/",
+          "fr": "petit-déjeuner"
+        },
+        {
+          "en": "lunch",
+          "ipa": "/lʌntʃ/",
+          "fr": "déjeuner"
+        },
+        {
+          "en": "dinner",
+          "ipa": "/ˈdɪnə/",
+          "fr": "dîner"
+        },
+        {
+          "en": "meal",
+          "ipa": "/miːl/",
+          "fr": "repas"
+        },
+        {
+          "en": "water",
+          "ipa": "/ˈwɔːtə/",
+          "fr": "eau"
+        },
+        {
+          "en": "coffee",
+          "ipa": "/ˈkɒfi/",
+          "fr": "café (boisson)"
+        },
+        {
+          "en": "tea",
+          "ipa": "/tiː/",
+          "fr": "thé"
+        },
+        {
+          "en": "juice",
+          "ipa": "/dʒuːs/",
+          "fr": "jus"
+        },
+        {
+          "en": "wine",
+          "ipa": "/waɪn/",
+          "fr": "vin"
+        },
+        {
+          "en": "beer",
+          "ipa": "/bɪə/",
+          "fr": "bière"
+        },
+        {
+          "en": "flour",
+          "ipa": "/ˈflaʊə/",
+          "fr": "farine"
+        },
+        {
+          "en": "honey",
+          "ipa": "/ˈhʌni/",
+          "fr": "miel"
+        },
+        {
+          "en": "snack",
+          "ipa": "/snæk/",
+          "fr": "en-cas"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "theme": "La cuisine et les repas",
+      "words": [
+        {
+          "en": "kitchen",
+          "ipa": "/ˈkɪtʃɪn/",
+          "fr": "cuisine (pièce)"
+        },
+        {
+          "en": "cook",
+          "ipa": "/kʊk/",
+          "fr": "cuisiner, cuisinier"
+        },
+        {
+          "en": "recipe",
+          "ipa": "/ˈresəpi/",
+          "fr": "recette"
+        },
+        {
+          "en": "oven",
+          "ipa": "/ˈʌvn/",
+          "fr": "four"
+        },
+        {
+          "en": "stove",
+          "ipa": "/stəʊv/",
+          "fr": "cuisinière"
+        },
+        {
+          "en": "fridge",
+          "ipa": "/frɪdʒ/",
+          "fr": "réfrigérateur"
+        },
+        {
+          "en": "freezer",
+          "ipa": "/ˈfriːzə/",
+          "fr": "congélateur"
+        },
+        {
+          "en": "microwave",
+          "ipa": "/ˈmaɪkrəweɪv/",
+          "fr": "micro-ondes"
+        },
+        {
+          "en": "kettle",
+          "ipa": "/ˈketl/",
+          "fr": "bouilloire"
+        },
+        {
+          "en": "pan",
+          "ipa": "/pæn/",
+          "fr": "poêle"
+        },
+        {
+          "en": "pot",
+          "ipa": "/pɒt/",
+          "fr": "casserole"
+        },
+        {
+          "en": "plate",
+          "ipa": "/pleɪt/",
+          "fr": "assiette"
+        },
+        {
+          "en": "bowl",
+          "ipa": "/bəʊl/",
+          "fr": "bol"
+        },
+        {
+          "en": "cup",
+          "ipa": "/kʌp/",
+          "fr": "tasse"
+        },
+        {
+          "en": "glass",
+          "ipa": "/ɡlɑːs/",
+          "fr": "verre"
+        },
+        {
+          "en": "bottle",
+          "ipa": "/ˈbɒtl/",
+          "fr": "bouteille"
+        },
+        {
+          "en": "knife",
+          "ipa": "/naɪf/",
+          "fr": "couteau"
+        },
+        {
+          "en": "fork",
+          "ipa": "/fɔːk/",
+          "fr": "fourchette"
+        },
+        {
+          "en": "spoon",
+          "ipa": "/spuːn/",
+          "fr": "cuillère"
+        },
+        {
+          "en": "napkin",
+          "ipa": "/ˈnæpkɪn/",
+          "fr": "serviette de table"
+        },
+        {
+          "en": "tray",
+          "ipa": "/treɪ/",
+          "fr": "plateau"
+        },
+        {
+          "en": "table",
+          "ipa": "/ˈteɪbl/",
+          "fr": "table"
+        },
+        {
+          "en": "menu",
+          "ipa": "/ˈmenjuː/",
+          "fr": "menu, carte"
+        },
+        {
+          "en": "restaurant",
+          "ipa": "/ˈrestrɒnt/",
+          "fr": "restaurant"
+        },
+        {
+          "en": "café",
+          "ipa": "/ˈkæfeɪ/",
+          "fr": "café (lieu)"
+        },
+        {
+          "en": "waiter",
+          "ipa": "/ˈweɪtə/",
+          "fr": "serveur"
+        },
+        {
+          "en": "bill",
+          "ipa": "/bɪl/",
+          "fr": "addition, facture"
+        },
+        {
+          "en": "tip",
+          "ipa": "/tɪp/",
+          "fr": "pourboire, conseil"
+        },
+        {
+          "en": "order",
+          "ipa": "/ˈɔːdə/",
+          "fr": "commander, ordre"
+        },
+        {
+          "en": "serve",
+          "ipa": "/sɜːv/",
+          "fr": "servir"
+        },
+        {
+          "en": "boil",
+          "ipa": "/bɔɪl/",
+          "fr": "faire bouillir"
+        },
+        {
+          "en": "fry",
+          "ipa": "/fraɪ/",
+          "fr": "frire, faire revenir"
+        },
+        {
+          "en": "bake",
+          "ipa": "/beɪk/",
+          "fr": "cuire au four"
+        },
+        {
+          "en": "roast",
+          "ipa": "/rəʊst/",
+          "fr": "rôtir"
+        },
+        {
+          "en": "grill",
+          "ipa": "/ɡrɪl/",
+          "fr": "griller"
+        },
+        {
+          "en": "mix",
+          "ipa": "/mɪks/",
+          "fr": "mélanger"
+        },
+        {
+          "en": "slice",
+          "ipa": "/slaɪs/",
+          "fr": "trancher, tranche"
+        },
+        {
+          "en": "peel",
+          "ipa": "/piːl/",
+          "fr": "éplucher"
+        },
+        {
+          "en": "pour",
+          "ipa": "/pɔː/",
+          "fr": "verser"
+        },
+        {
+          "en": "stir",
+          "ipa": "/stɜː/",
+          "fr": "remuer"
+        },
+        {
+          "en": "hungry",
+          "ipa": "/ˈhʌŋɡri/",
+          "fr": "affamé"
+        },
+        {
+          "en": "thirsty",
+          "ipa": "/ˈθɜːsti/",
+          "fr": "assoiffé"
+        },
+        {
+          "en": "delicious",
+          "ipa": "/dɪˈlɪʃəs/",
+          "fr": "délicieux"
+        },
+        {
+          "en": "sweet",
+          "ipa": "/swiːt/",
+          "fr": "sucré, doux"
+        },
+        {
+          "en": "sour",
+          "ipa": "/ˈsaʊə/",
+          "fr": "acide"
+        },
+        {
+          "en": "bitter",
+          "ipa": "/ˈbɪtə/",
+          "fr": "amer"
+        },
+        {
+          "en": "spicy",
+          "ipa": "/ˈspaɪsi/",
+          "fr": "épicé"
+        },
+        {
+          "en": "fresh",
+          "ipa": "/freʃ/",
+          "fr": "frais"
+        },
+        {
+          "en": "frozen",
+          "ipa": "/ˈfrəʊzn/",
+          "fr": "congelé, gelé"
+        },
+        {
+          "en": "raw",
+          "ipa": "/rɔː/",
+          "fr": "cru"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "theme": "La maison et le mobilier",
+      "words": [
+        {
+          "en": "house",
+          "ipa": "/haʊs/",
+          "fr": "maison"
+        },
+        {
+          "en": "flat",
+          "ipa": "/flæt/",
+          "fr": "appartement (GB)"
+        },
+        {
+          "en": "apartment",
+          "ipa": "/əˈpɑːtmənt/",
+          "fr": "appartement (US)"
+        },
+        {
+          "en": "building",
+          "ipa": "/ˈbɪldɪŋ/",
+          "fr": "bâtiment, immeuble"
+        },
+        {
+          "en": "room",
+          "ipa": "/ruːm/",
+          "fr": "pièce, chambre"
+        },
+        {
+          "en": "bedroom",
+          "ipa": "/ˈbedruːm/",
+          "fr": "chambre"
+        },
+        {
+          "en": "bathroom",
+          "ipa": "/ˈbɑːθruːm/",
+          "fr": "salle de bain"
+        },
+        {
+          "en": "living room",
+          "ipa": "/ˈlɪvɪŋ ruːm/",
+          "fr": "salon"
+        },
+        {
+          "en": "hall",
+          "ipa": "/hɔːl/",
+          "fr": "entrée, hall"
+        },
+        {
+          "en": "stairs",
+          "ipa": "/steəz/",
+          "fr": "escalier"
+        },
+        {
+          "en": "floor",
+          "ipa": "/flɔː/",
+          "fr": "sol, étage"
+        },
+        {
+          "en": "ceiling",
+          "ipa": "/ˈsiːlɪŋ/",
+          "fr": "plafond"
+        },
+        {
+          "en": "wall",
+          "ipa": "/wɔːl/",
+          "fr": "mur"
+        },
+        {
+          "en": "roof",
+          "ipa": "/ruːf/",
+          "fr": "toit"
+        },
+        {
+          "en": "door",
+          "ipa": "/dɔː/",
+          "fr": "porte"
+        },
+        {
+          "en": "window",
+          "ipa": "/ˈwɪndəʊ/",
+          "fr": "fenêtre"
+        },
+        {
+          "en": "key",
+          "ipa": "/kiː/",
+          "fr": "clé"
+        },
+        {
+          "en": "lock",
+          "ipa": "/lɒk/",
+          "fr": "serrure, verrouiller"
+        },
+        {
+          "en": "garden",
+          "ipa": "/ˈɡɑːdn/",
+          "fr": "jardin"
+        },
+        {
+          "en": "garage",
+          "ipa": "/ˈɡærɑːʒ/",
+          "fr": "garage"
+        },
+        {
+          "en": "basement",
+          "ipa": "/ˈbeɪsmənt/",
+          "fr": "sous-sol"
+        },
+        {
+          "en": "attic",
+          "ipa": "/ˈætɪk/",
+          "fr": "grenier"
+        },
+        {
+          "en": "balcony",
+          "ipa": "/ˈbælkəni/",
+          "fr": "balcon"
+        },
+        {
+          "en": "furniture",
+          "ipa": "/ˈfɜːnɪtʃə/",
+          "fr": "meubles"
+        },
+        {
+          "en": "chair",
+          "ipa": "/tʃeə/",
+          "fr": "chaise"
+        },
+        {
+          "en": "sofa",
+          "ipa": "/ˈsəʊfə/",
+          "fr": "canapé"
+        },
+        {
+          "en": "bed",
+          "ipa": "/bed/",
+          "fr": "lit"
+        },
+        {
+          "en": "desk",
+          "ipa": "/desk/",
+          "fr": "bureau (meuble)"
+        },
+        {
+          "en": "shelf",
+          "ipa": "/ʃelf/",
+          "fr": "étagère"
+        },
+        {
+          "en": "cupboard",
+          "ipa": "/ˈkʌbəd/",
+          "fr": "placard"
+        },
+        {
+          "en": "drawer",
+          "ipa": "/drɔː/",
+          "fr": "tiroir"
+        },
+        {
+          "en": "mirror",
+          "ipa": "/ˈmɪrə/",
+          "fr": "miroir"
+        },
+        {
+          "en": "lamp",
+          "ipa": "/læmp/",
+          "fr": "lampe"
+        },
+        {
+          "en": "light",
+          "ipa": "/laɪt/",
+          "fr": "lumière, léger"
+        },
+        {
+          "en": "curtain",
+          "ipa": "/ˈkɜːtn/",
+          "fr": "rideau"
+        },
+        {
+          "en": "carpet",
+          "ipa": "/ˈkɑːpɪt/",
+          "fr": "moquette, tapis"
+        },
+        {
+          "en": "blanket",
+          "ipa": "/ˈblæŋkɪt/",
+          "fr": "couverture"
+        },
+        {
+          "en": "pillow",
+          "ipa": "/ˈpɪləʊ/",
+          "fr": "oreiller"
+        },
+        {
+          "en": "sheet",
+          "ipa": "/ʃiːt/",
+          "fr": "drap, feuille"
+        },
+        {
+          "en": "towel",
+          "ipa": "/ˈtaʊəl/",
+          "fr": "serviette de bain"
+        },
+        {
+          "en": "shower",
+          "ipa": "/ˈʃaʊə/",
+          "fr": "douche"
+        },
+        {
+          "en": "bath",
+          "ipa": "/bɑːθ/",
+          "fr": "bain, baignoire"
+        },
+        {
+          "en": "sink",
+          "ipa": "/sɪŋk/",
+          "fr": "évier, lavabo"
+        },
+        {
+          "en": "toilet",
+          "ipa": "/ˈtɔɪlət/",
+          "fr": "toilettes"
+        },
+        {
+          "en": "heating",
+          "ipa": "/ˈhiːtɪŋ/",
+          "fr": "chauffage"
+        },
+        {
+          "en": "rent",
+          "ipa": "/rent/",
+          "fr": "loyer, louer"
+        },
+        {
+          "en": "neighbourhood",
+          "ipa": "/ˈneɪbəhʊd/",
+          "fr": "quartier"
+        },
+        {
+          "en": "address",
+          "ipa": "/əˈdres/",
+          "fr": "adresse"
+        },
+        {
+          "en": "tidy",
+          "ipa": "/ˈtaɪdi/",
+          "fr": "rangé, ordonné"
+        },
+        {
+          "en": "dirty",
+          "ipa": "/ˈdɜːti/",
+          "fr": "sale"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "theme": "La ville, les commerces et les bâtiments",
+      "words": [
+        {
+          "en": "city",
+          "ipa": "/ˈsɪti/",
+          "fr": "ville, grande ville"
+        },
+        {
+          "en": "town",
+          "ipa": "/taʊn/",
+          "fr": "ville (petite)"
+        },
+        {
+          "en": "village",
+          "ipa": "/ˈvɪlɪdʒ/",
+          "fr": "village"
+        },
+        {
+          "en": "capital",
+          "ipa": "/ˈkæpɪtl/",
+          "fr": "capitale"
+        },
+        {
+          "en": "street",
+          "ipa": "/striːt/",
+          "fr": "rue"
+        },
+        {
+          "en": "road",
+          "ipa": "/rəʊd/",
+          "fr": "route"
+        },
+        {
+          "en": "avenue",
+          "ipa": "/ˈævənjuː/",
+          "fr": "avenue"
+        },
+        {
+          "en": "square",
+          "ipa": "/skweə/",
+          "fr": "place, carré"
+        },
+        {
+          "en": "corner",
+          "ipa": "/ˈkɔːnə/",
+          "fr": "coin"
+        },
+        {
+          "en": "crossroads",
+          "ipa": "/ˈkrɒsrəʊdz/",
+          "fr": "carrefour"
+        },
+        {
+          "en": "pavement",
+          "ipa": "/ˈpeɪvmənt/",
+          "fr": "trottoir"
+        },
+        {
+          "en": "bridge",
+          "ipa": "/brɪdʒ/",
+          "fr": "pont"
+        },
+        {
+          "en": "park",
+          "ipa": "/pɑːk/",
+          "fr": "parc, se garer"
+        },
+        {
+          "en": "shop",
+          "ipa": "/ʃɒp/",
+          "fr": "magasin"
+        },
+        {
+          "en": "store",
+          "ipa": "/stɔː/",
+          "fr": "magasin (US)"
+        },
+        {
+          "en": "supermarket",
+          "ipa": "/ˈsuːpəmɑːkɪt/",
+          "fr": "supermarché"
+        },
+        {
+          "en": "market",
+          "ipa": "/ˈmɑːkɪt/",
+          "fr": "marché"
+        },
+        {
+          "en": "bakery",
+          "ipa": "/ˈbeɪkəri/",
+          "fr": "boulangerie"
+        },
+        {
+          "en": "butcher",
+          "ipa": "/ˈbʊtʃə/",
+          "fr": "boucher"
+        },
+        {
+          "en": "bank",
+          "ipa": "/bæŋk/",
+          "fr": "banque, rive"
+        },
+        {
+          "en": "post office",
+          "ipa": "/ˈpəʊst ˌɒfɪs/",
+          "fr": "bureau de poste"
+        },
+        {
+          "en": "library",
+          "ipa": "/ˈlaɪbrəri/",
+          "fr": "bibliothèque"
+        },
+        {
+          "en": "museum",
+          "ipa": "/mjuˈziːəm/",
+          "fr": "musée"
+        },
+        {
+          "en": "theatre",
+          "ipa": "/ˈθɪətə/",
+          "fr": "théâtre"
+        },
+        {
+          "en": "cinema",
+          "ipa": "/ˈsɪnəmə/",
+          "fr": "cinéma"
+        },
+        {
+          "en": "hotel",
+          "ipa": "/həʊˈtel/",
+          "fr": "hôtel"
+        },
+        {
+          "en": "church",
+          "ipa": "/tʃɜːtʃ/",
+          "fr": "église"
+        },
+        {
+          "en": "school",
+          "ipa": "/skuːl/",
+          "fr": "école"
+        },
+        {
+          "en": "university",
+          "ipa": "/ˌjuːnɪˈvɜːsəti/",
+          "fr": "université"
+        },
+        {
+          "en": "office",
+          "ipa": "/ˈɒfɪs/",
+          "fr": "bureau (lieu)"
+        },
+        {
+          "en": "factory",
+          "ipa": "/ˈfæktri/",
+          "fr": "usine"
+        },
+        {
+          "en": "station",
+          "ipa": "/ˈsteɪʃn/",
+          "fr": "gare, station"
+        },
+        {
+          "en": "airport",
+          "ipa": "/ˈeəpɔːt/",
+          "fr": "aéroport"
+        },
+        {
+          "en": "stadium",
+          "ipa": "/ˈsteɪdiəm/",
+          "fr": "stade"
+        },
+        {
+          "en": "swimming pool",
+          "ipa": "/ˈswɪmɪŋ puːl/",
+          "fr": "piscine"
+        },
+        {
+          "en": "police station",
+          "ipa": "/pəˈliːs ˌsteɪʃn/",
+          "fr": "commissariat"
+        },
+        {
+          "en": "town hall",
+          "ipa": "/ˌtaʊn ˈhɔːl/",
+          "fr": "mairie"
+        },
+        {
+          "en": "car park",
+          "ipa": "/ˈkɑː pɑːk/",
+          "fr": "parking"
+        },
+        {
+          "en": "traffic",
+          "ipa": "/ˈtræfɪk/",
+          "fr": "circulation"
+        },
+        {
+          "en": "traffic light",
+          "ipa": "/ˈtræfɪk laɪt/",
+          "fr": "feu tricolore"
+        },
+        {
+          "en": "sign",
+          "ipa": "/saɪn/",
+          "fr": "panneau, signer"
+        },
+        {
+          "en": "map",
+          "ipa": "/mæp/",
+          "fr": "carte, plan"
+        },
+        {
+          "en": "centre",
+          "ipa": "/ˈsentə/",
+          "fr": "centre"
+        },
+        {
+          "en": "suburb",
+          "ipa": "/ˈsʌbɜːb/",
+          "fr": "banlieue"
+        },
+        {
+          "en": "countryside",
+          "ipa": "/ˈkʌntrisaɪd/",
+          "fr": "campagne"
+        },
+        {
+          "en": "noise",
+          "ipa": "/nɔɪz/",
+          "fr": "bruit"
+        },
+        {
+          "en": "crowd",
+          "ipa": "/kraʊd/",
+          "fr": "foule"
+        },
+        {
+          "en": "queue",
+          "ipa": "/kjuː/",
+          "fr": "file d'attente"
+        },
+        {
+          "en": "local",
+          "ipa": "/ˈləʊkl/",
+          "fr": "local"
+        },
+        {
+          "en": "public",
+          "ipa": "/ˈpʌblɪk/",
+          "fr": "public"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "theme": "Les transports et les voyages",
+      "words": [
+        {
+          "en": "travel",
+          "ipa": "/ˈtrævl/",
+          "fr": "voyager"
+        },
+        {
+          "en": "trip",
+          "ipa": "/trɪp/",
+          "fr": "voyage (court)"
+        },
+        {
+          "en": "journey",
+          "ipa": "/ˈdʒɜːni/",
+          "fr": "trajet"
+        },
+        {
+          "en": "holiday",
+          "ipa": "/ˈhɒlədeɪ/",
+          "fr": "vacances"
+        },
+        {
+          "en": "tourist",
+          "ipa": "/ˈtʊərɪst/",
+          "fr": "touriste"
+        },
+        {
+          "en": "car",
+          "ipa": "/kɑː/",
+          "fr": "voiture"
+        },
+        {
+          "en": "bus",
+          "ipa": "/bʌs/",
+          "fr": "bus"
+        },
+        {
+          "en": "train",
+          "ipa": "/treɪn/",
+          "fr": "train"
+        },
+        {
+          "en": "plane",
+          "ipa": "/pleɪn/",
+          "fr": "avion"
+        },
+        {
+          "en": "flight",
+          "ipa": "/flaɪt/",
+          "fr": "vol"
+        },
+        {
+          "en": "boat",
+          "ipa": "/bəʊt/",
+          "fr": "bateau"
+        },
+        {
+          "en": "ship",
+          "ipa": "/ʃɪp/",
+          "fr": "navire"
+        },
+        {
+          "en": "bike",
+          "ipa": "/baɪk/",
+          "fr": "vélo"
+        },
+        {
+          "en": "motorbike",
+          "ipa": "/ˈməʊtəbaɪk/",
+          "fr": "moto"
+        },
+        {
+          "en": "taxi",
+          "ipa": "/ˈtæksi/",
+          "fr": "taxi"
+        },
+        {
+          "en": "underground",
+          "ipa": "/ˈʌndəɡraʊnd/",
+          "fr": "métro (GB)"
+        },
+        {
+          "en": "lorry",
+          "ipa": "/ˈlɒri/",
+          "fr": "camion (GB)"
+        },
+        {
+          "en": "ticket",
+          "ipa": "/ˈtɪkɪt/",
+          "fr": "billet"
+        },
+        {
+          "en": "platform",
+          "ipa": "/ˈplætfɔːm/",
+          "fr": "quai"
+        },
+        {
+          "en": "seat",
+          "ipa": "/siːt/",
+          "fr": "siège, place"
+        },
+        {
+          "en": "luggage",
+          "ipa": "/ˈlʌɡɪdʒ/",
+          "fr": "bagages"
+        },
+        {
+          "en": "suitcase",
+          "ipa": "/ˈsuːtkeɪs/",
+          "fr": "valise"
+        },
+        {
+          "en": "passport",
+          "ipa": "/ˈpɑːspɔːt/",
+          "fr": "passeport"
+        },
+        {
+          "en": "visa",
+          "ipa": "/ˈviːzə/",
+          "fr": "visa"
+        },
+        {
+          "en": "customs",
+          "ipa": "/ˈkʌstəmz/",
+          "fr": "douane"
+        },
+        {
+          "en": "border",
+          "ipa": "/ˈbɔːdə/",
+          "fr": "frontière"
+        },
+        {
+          "en": "departure",
+          "ipa": "/dɪˈpɑːtʃə/",
+          "fr": "départ"
+        },
+        {
+          "en": "arrival",
+          "ipa": "/əˈraɪvl/",
+          "fr": "arrivée"
+        },
+        {
+          "en": "delay",
+          "ipa": "/dɪˈleɪ/",
+          "fr": "retard"
+        },
+        {
+          "en": "timetable",
+          "ipa": "/ˈtaɪmteɪbl/",
+          "fr": "horaires"
+        },
+        {
+          "en": "driver",
+          "ipa": "/ˈdraɪvə/",
+          "fr": "conducteur"
+        },
+        {
+          "en": "drive",
+          "ipa": "/draɪv/",
+          "fr": "conduire"
+        },
+        {
+          "en": "ride",
+          "ipa": "/raɪd/",
+          "fr": "rouler, monter (à vélo)"
+        },
+        {
+          "en": "fly",
+          "ipa": "/flaɪ/",
+          "fr": "voler, prendre l'avion"
+        },
+        {
+          "en": "sail",
+          "ipa": "/seɪl/",
+          "fr": "naviguer"
+        },
+        {
+          "en": "engine",
+          "ipa": "/ˈendʒɪn/",
+          "fr": "moteur"
+        },
+        {
+          "en": "wheel",
+          "ipa": "/wiːl/",
+          "fr": "roue"
+        },
+        {
+          "en": "fuel",
+          "ipa": "/ˈfjuːəl/",
+          "fr": "carburant"
+        },
+        {
+          "en": "petrol",
+          "ipa": "/ˈpetrəl/",
+          "fr": "essence"
+        },
+        {
+          "en": "speed",
+          "ipa": "/spiːd/",
+          "fr": "vitesse"
+        },
+        {
+          "en": "distance",
+          "ipa": "/ˈdɪstəns/",
+          "fr": "distance"
+        },
+        {
+          "en": "route",
+          "ipa": "/ruːt/",
+          "fr": "itinéraire"
+        },
+        {
+          "en": "direction",
+          "ipa": "/dəˈrekʃn/",
+          "fr": "direction"
+        },
+        {
+          "en": "abroad",
+          "ipa": "/əˈbrɔːd/",
+          "fr": "à l'étranger"
+        },
+        {
+          "en": "booking",
+          "ipa": "/ˈbʊkɪŋ/",
+          "fr": "réservation"
+        },
+        {
+          "en": "guide",
+          "ipa": "/ɡaɪd/",
+          "fr": "guide"
+        },
+        {
+          "en": "adventure",
+          "ipa": "/ədˈventʃə/",
+          "fr": "aventure"
+        },
+        {
+          "en": "destination",
+          "ipa": "/ˌdestɪˈneɪʃn/",
+          "fr": "destination"
+        },
+        {
+          "en": "traffic jam",
+          "ipa": "/ˈtræfɪk dʒæm/",
+          "fr": "embouteillage"
+        },
+        {
+          "en": "accommodation",
+          "ipa": "/əˌkɒməˈdeɪʃn/",
+          "fr": "hébergement"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "theme": "Le travail et les métiers",
+      "words": [
+        {
+          "en": "job",
+          "ipa": "/dʒɒb/",
+          "fr": "emploi, travail"
+        },
+        {
+          "en": "career",
+          "ipa": "/kəˈrɪə/",
+          "fr": "carrière"
+        },
+        {
+          "en": "employer",
+          "ipa": "/ɪmˈplɔɪə/",
+          "fr": "employeur"
+        },
+        {
+          "en": "employee",
+          "ipa": "/ɪmˈplɔɪiː/",
+          "fr": "employé"
+        },
+        {
+          "en": "staff",
+          "ipa": "/stɑːf/",
+          "fr": "personnel"
+        },
+        {
+          "en": "colleague",
+          "ipa": "/ˈkɒliːɡ/",
+          "fr": "collègue"
+        },
+        {
+          "en": "boss",
+          "ipa": "/bɒs/",
+          "fr": "patron"
+        },
+        {
+          "en": "manager",
+          "ipa": "/ˈmænɪdʒə/",
+          "fr": "responsable"
+        },
+        {
+          "en": "director",
+          "ipa": "/dəˈrektə/",
+          "fr": "directeur"
+        },
+        {
+          "en": "team",
+          "ipa": "/tiːm/",
+          "fr": "équipe"
+        },
+        {
+          "en": "meeting",
+          "ipa": "/ˈmiːtɪŋ/",
+          "fr": "réunion"
+        },
+        {
+          "en": "task",
+          "ipa": "/tɑːsk/",
+          "fr": "tâche"
+        },
+        {
+          "en": "project",
+          "ipa": "/ˈprɒdʒekt/",
+          "fr": "projet"
+        },
+        {
+          "en": "deadline",
+          "ipa": "/ˈdedlaɪn/",
+          "fr": "échéance, date limite"
+        },
+        {
+          "en": "salary",
+          "ipa": "/ˈsæləri/",
+          "fr": "salaire"
+        },
+        {
+          "en": "wage",
+          "ipa": "/weɪdʒ/",
+          "fr": "salaire (horaire)"
+        },
+        {
+          "en": "contract",
+          "ipa": "/ˈkɒntrækt/",
+          "fr": "contrat"
+        },
+        {
+          "en": "interview",
+          "ipa": "/ˈɪntəvjuː/",
+          "fr": "entretien"
+        },
+        {
+          "en": "CV",
+          "ipa": "/ˌsiː ˈviː/",
+          "fr": "CV"
+        },
+        {
+          "en": "experience",
+          "ipa": "/ɪkˈspɪəriəns/",
+          "fr": "expérience"
+        },
+        {
+          "en": "skill",
+          "ipa": "/skɪl/",
+          "fr": "compétence"
+        },
+        {
+          "en": "training",
+          "ipa": "/ˈtreɪnɪŋ/",
+          "fr": "formation"
+        },
+        {
+          "en": "promotion",
+          "ipa": "/prəˈməʊʃn/",
+          "fr": "promotion"
+        },
+        {
+          "en": "retirement",
+          "ipa": "/rɪˈtaɪəmənt/",
+          "fr": "retraite"
+        },
+        {
+          "en": "unemployed",
+          "ipa": "/ˌʌnɪmˈplɔɪd/",
+          "fr": "au chômage"
+        },
+        {
+          "en": "teacher",
+          "ipa": "/ˈtiːtʃə/",
+          "fr": "professeur"
+        },
+        {
+          "en": "engineer",
+          "ipa": "/ˌendʒɪˈnɪə/",
+          "fr": "ingénieur"
+        },
+        {
+          "en": "lawyer",
+          "ipa": "/ˈlɔːjə/",
+          "fr": "avocat"
+        },
+        {
+          "en": "accountant",
+          "ipa": "/əˈkaʊntənt/",
+          "fr": "comptable"
+        },
+        {
+          "en": "farmer",
+          "ipa": "/ˈfɑːmə/",
+          "fr": "agriculteur"
+        },
+        {
+          "en": "builder",
+          "ipa": "/ˈbɪldə/",
+          "fr": "constructeur, maçon"
+        },
+        {
+          "en": "plumber",
+          "ipa": "/ˈplʌmə/",
+          "fr": "plombier"
+        },
+        {
+          "en": "electrician",
+          "ipa": "/ɪˌlekˈtrɪʃn/",
+          "fr": "électricien"
+        },
+        {
+          "en": "mechanic",
+          "ipa": "/məˈkænɪk/",
+          "fr": "mécanicien"
+        },
+        {
+          "en": "hairdresser",
+          "ipa": "/ˈheədresə/",
+          "fr": "coiffeur"
+        },
+        {
+          "en": "chef",
+          "ipa": "/ʃef/",
+          "fr": "chef cuisinier"
+        },
+        {
+          "en": "soldier",
+          "ipa": "/ˈsəʊldʒə/",
+          "fr": "soldat"
+        },
+        {
+          "en": "firefighter",
+          "ipa": "/ˈfaɪəfaɪtə/",
+          "fr": "pompier"
+        },
+        {
+          "en": "scientist",
+          "ipa": "/ˈsaɪəntɪst/",
+          "fr": "scientifique"
+        },
+        {
+          "en": "journalist",
+          "ipa": "/ˈdʒɜːnəlɪst/",
+          "fr": "journaliste"
+        },
+        {
+          "en": "artist",
+          "ipa": "/ˈɑːtɪst/",
+          "fr": "artiste"
+        },
+        {
+          "en": "secretary",
+          "ipa": "/ˈsekrətri/",
+          "fr": "secrétaire"
+        },
+        {
+          "en": "salesperson",
+          "ipa": "/ˈseɪlzpɜːsn/",
+          "fr": "vendeur"
+        },
+        {
+          "en": "cleaner",
+          "ipa": "/ˈkliːnə/",
+          "fr": "agent d'entretien"
+        },
+        {
+          "en": "pilot",
+          "ipa": "/ˈpaɪlət/",
+          "fr": "pilote"
+        },
+        {
+          "en": "officer",
+          "ipa": "/ˈɒfɪsə/",
+          "fr": "agent, officier"
+        },
+        {
+          "en": "apply",
+          "ipa": "/əˈplaɪ/",
+          "fr": "postuler, appliquer"
+        },
+        {
+          "en": "hire",
+          "ipa": "/ˈhaɪə/",
+          "fr": "embaucher"
+        },
+        {
+          "en": "resign",
+          "ipa": "/rɪˈzaɪn/",
+          "fr": "démissionner"
+        },
+        {
+          "en": "overtime",
+          "ipa": "/ˈəʊvətaɪm/",
+          "fr": "heures supplémentaires"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "theme": "L'argent, l'entreprise et l'économie",
+      "words": [
+        {
+          "en": "money",
+          "ipa": "/ˈmʌni/",
+          "fr": "argent"
+        },
+        {
+          "en": "cash",
+          "ipa": "/kæʃ/",
+          "fr": "espèces"
+        },
+        {
+          "en": "coin",
+          "ipa": "/kɔɪn/",
+          "fr": "pièce de monnaie"
+        },
+        {
+          "en": "note",
+          "ipa": "/nəʊt/",
+          "fr": "billet, note"
+        },
+        {
+          "en": "price",
+          "ipa": "/praɪs/",
+          "fr": "prix"
+        },
+        {
+          "en": "value",
+          "ipa": "/ˈvæljuː/",
+          "fr": "valeur"
+        },
+        {
+          "en": "cheap",
+          "ipa": "/tʃiːp/",
+          "fr": "bon marché"
+        },
+        {
+          "en": "expensive",
+          "ipa": "/ɪkˈspensɪv/",
+          "fr": "cher"
+        },
+        {
+          "en": "free",
+          "ipa": "/friː/",
+          "fr": "gratuit, libre"
+        },
+        {
+          "en": "discount",
+          "ipa": "/ˈdɪskaʊnt/",
+          "fr": "réduction"
+        },
+        {
+          "en": "sale",
+          "ipa": "/seɪl/",
+          "fr": "vente, soldes"
+        },
+        {
+          "en": "customer",
+          "ipa": "/ˈkʌstəmə/",
+          "fr": "client"
+        },
+        {
+          "en": "product",
+          "ipa": "/ˈprɒdʌkt/",
+          "fr": "produit"
+        },
+        {
+          "en": "service",
+          "ipa": "/ˈsɜːvɪs/",
+          "fr": "service"
+        },
+        {
+          "en": "company",
+          "ipa": "/ˈkʌmpəni/",
+          "fr": "entreprise"
+        },
+        {
+          "en": "business",
+          "ipa": "/ˈbɪznəs/",
+          "fr": "affaires, entreprise"
+        },
+        {
+          "en": "trade",
+          "ipa": "/treɪd/",
+          "fr": "commerce"
+        },
+        {
+          "en": "economy",
+          "ipa": "/ɪˈkɒnəmi/",
+          "fr": "économie"
+        },
+        {
+          "en": "profit",
+          "ipa": "/ˈprɒfɪt/",
+          "fr": "bénéfice"
+        },
+        {
+          "en": "loss",
+          "ipa": "/lɒs/",
+          "fr": "perte"
+        },
+        {
+          "en": "income",
+          "ipa": "/ˈɪnkʌm/",
+          "fr": "revenu"
+        },
+        {
+          "en": "budget",
+          "ipa": "/ˈbʌdʒɪt/",
+          "fr": "budget"
+        },
+        {
+          "en": "expense",
+          "ipa": "/ɪkˈspens/",
+          "fr": "dépense"
+        },
+        {
+          "en": "tax",
+          "ipa": "/tæks/",
+          "fr": "impôt, taxe"
+        },
+        {
+          "en": "bank account",
+          "ipa": "/ˈbæŋk əkaʊnt/",
+          "fr": "compte bancaire"
+        },
+        {
+          "en": "credit card",
+          "ipa": "/ˈkredɪt kɑːd/",
+          "fr": "carte de crédit"
+        },
+        {
+          "en": "loan",
+          "ipa": "/ləʊn/",
+          "fr": "prêt"
+        },
+        {
+          "en": "debt",
+          "ipa": "/det/",
+          "fr": "dette"
+        },
+        {
+          "en": "interest",
+          "ipa": "/ˈɪntrəst/",
+          "fr": "intérêt"
+        },
+        {
+          "en": "invest",
+          "ipa": "/ɪnˈvest/",
+          "fr": "investir"
+        },
+        {
+          "en": "stock market",
+          "ipa": "/ˈstɒk mɑːkɪt/",
+          "fr": "bourse"
+        },
+        {
+          "en": "insurance",
+          "ipa": "/ɪnˈʃʊərəns/",
+          "fr": "assurance"
+        },
+        {
+          "en": "invoice",
+          "ipa": "/ˈɪnvɔɪs/",
+          "fr": "facture"
+        },
+        {
+          "en": "receipt",
+          "ipa": "/rɪˈsiːt/",
+          "fr": "reçu, ticket"
+        },
+        {
+          "en": "currency",
+          "ipa": "/ˈkʌrənsi/",
+          "fr": "devise, monnaie"
+        },
+        {
+          "en": "growth",
+          "ipa": "/ɡrəʊθ/",
+          "fr": "croissance"
+        },
+        {
+          "en": "crisis",
+          "ipa": "/ˈkraɪsɪs/",
+          "fr": "crise"
+        },
+        {
+          "en": "inflation",
+          "ipa": "/ɪnˈfleɪʃn/",
+          "fr": "inflation"
+        },
+        {
+          "en": "competition",
+          "ipa": "/ˌkɒmpəˈtɪʃn/",
+          "fr": "concurrence"
+        },
+        {
+          "en": "deal",
+          "ipa": "/diːl/",
+          "fr": "accord, marché"
+        },
+        {
+          "en": "supply",
+          "ipa": "/səˈplaɪ/",
+          "fr": "approvisionnement"
+        },
+        {
+          "en": "demand",
+          "ipa": "/dɪˈmɑːnd/",
+          "fr": "demande, exiger"
+        },
+        {
+          "en": "advertising",
+          "ipa": "/ˈædvətaɪzɪŋ/",
+          "fr": "publicité"
+        },
+        {
+          "en": "brand",
+          "ipa": "/brænd/",
+          "fr": "marque"
+        },
+        {
+          "en": "afford",
+          "ipa": "/əˈfɔːd/",
+          "fr": "avoir les moyens de"
+        },
+        {
+          "en": "borrow",
+          "ipa": "/ˈbɒrəʊ/",
+          "fr": "emprunter"
+        },
+        {
+          "en": "lend",
+          "ipa": "/lend/",
+          "fr": "prêter"
+        },
+        {
+          "en": "owe",
+          "ipa": "/əʊ/",
+          "fr": "devoir (de l'argent)"
+        },
+        {
+          "en": "rich",
+          "ipa": "/rɪtʃ/",
+          "fr": "riche"
+        },
+        {
+          "en": "poor",
+          "ipa": "/pɔː/",
+          "fr": "pauvre"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "theme": "L'école et l'éducation",
+      "words": [
+        {
+          "en": "education",
+          "ipa": "/ˌedʒuˈkeɪʃn/",
+          "fr": "éducation"
+        },
+        {
+          "en": "student",
+          "ipa": "/ˈstjuːdnt/",
+          "fr": "étudiant"
+        },
+        {
+          "en": "pupil",
+          "ipa": "/ˈpjuːpl/",
+          "fr": "élève"
+        },
+        {
+          "en": "class",
+          "ipa": "/klɑːs/",
+          "fr": "classe, cours"
+        },
+        {
+          "en": "lesson",
+          "ipa": "/ˈlesn/",
+          "fr": "leçon"
+        },
+        {
+          "en": "course",
+          "ipa": "/kɔːs/",
+          "fr": "cours, formation"
+        },
+        {
+          "en": "subject",
+          "ipa": "/ˈsʌbdʒɪkt/",
+          "fr": "matière, sujet"
+        },
+        {
+          "en": "homework",
+          "ipa": "/ˈhəʊmwɜːk/",
+          "fr": "devoirs"
+        },
+        {
+          "en": "exam",
+          "ipa": "/ɪɡˈzæm/",
+          "fr": "examen"
+        },
+        {
+          "en": "mark",
+          "ipa": "/mɑːk/",
+          "fr": "note, marque"
+        },
+        {
+          "en": "grade",
+          "ipa": "/ɡreɪd/",
+          "fr": "note, niveau"
+        },
+        {
+          "en": "degree",
+          "ipa": "/dɪˈɡriː/",
+          "fr": "diplôme universitaire"
+        },
+        {
+          "en": "diploma",
+          "ipa": "/dɪˈpləʊmə/",
+          "fr": "diplôme"
+        },
+        {
+          "en": "knowledge",
+          "ipa": "/ˈnɒlɪdʒ/",
+          "fr": "connaissance"
+        },
+        {
+          "en": "book",
+          "ipa": "/bʊk/",
+          "fr": "livre, réserver"
+        },
+        {
+          "en": "notebook",
+          "ipa": "/ˈnəʊtbʊk/",
+          "fr": "cahier"
+        },
+        {
+          "en": "page",
+          "ipa": "/peɪdʒ/",
+          "fr": "page"
+        },
+        {
+          "en": "pen",
+          "ipa": "/pen/",
+          "fr": "stylo"
+        },
+        {
+          "en": "pencil",
+          "ipa": "/ˈpensl/",
+          "fr": "crayon"
+        },
+        {
+          "en": "rubber",
+          "ipa": "/ˈrʌbə/",
+          "fr": "gomme, caoutchouc"
+        },
+        {
+          "en": "ruler",
+          "ipa": "/ˈruːlə/",
+          "fr": "règle"
+        },
+        {
+          "en": "board",
+          "ipa": "/bɔːd/",
+          "fr": "tableau, conseil"
+        },
+        {
+          "en": "classroom",
+          "ipa": "/ˈklɑːsruːm/",
+          "fr": "salle de classe"
+        },
+        {
+          "en": "headteacher",
+          "ipa": "/ˌhedˈtiːtʃə/",
+          "fr": "directeur d'école"
+        },
+        {
+          "en": "term",
+          "ipa": "/tɜːm/",
+          "fr": "trimestre, terme"
+        },
+        {
+          "en": "playground",
+          "ipa": "/ˈpleɪɡraʊnd/",
+          "fr": "cour de récréation"
+        },
+        {
+          "en": "dictionary",
+          "ipa": "/ˈdɪkʃənri/",
+          "fr": "dictionnaire"
+        },
+        {
+          "en": "essay",
+          "ipa": "/ˈeseɪ/",
+          "fr": "dissertation"
+        },
+        {
+          "en": "question",
+          "ipa": "/ˈkwestʃən/",
+          "fr": "question"
+        },
+        {
+          "en": "mistake",
+          "ipa": "/mɪˈsteɪk/",
+          "fr": "erreur"
+        },
+        {
+          "en": "correct",
+          "ipa": "/kəˈrekt/",
+          "fr": "corriger, correct"
+        },
+        {
+          "en": "practice",
+          "ipa": "/ˈpræktɪs/",
+          "fr": "entraînement, pratique"
+        },
+        {
+          "en": "revise",
+          "ipa": "/rɪˈvaɪz/",
+          "fr": "réviser"
+        },
+        {
+          "en": "memorise",
+          "ipa": "/ˈmeməraɪz/",
+          "fr": "mémoriser"
+        },
+        {
+          "en": "language",
+          "ipa": "/ˈlæŋɡwɪdʒ/",
+          "fr": "langue"
+        },
+        {
+          "en": "grammar",
+          "ipa": "/ˈɡræmə/",
+          "fr": "grammaire"
+        },
+        {
+          "en": "vocabulary",
+          "ipa": "/vəˈkæbjələri/",
+          "fr": "vocabulaire"
+        },
+        {
+          "en": "spelling",
+          "ipa": "/ˈspelɪŋ/",
+          "fr": "orthographe"
+        },
+        {
+          "en": "sentence",
+          "ipa": "/ˈsentəns/",
+          "fr": "phrase"
+        },
+        {
+          "en": "word",
+          "ipa": "/wɜːd/",
+          "fr": "mot"
+        },
+        {
+          "en": "letter",
+          "ipa": "/ˈletə/",
+          "fr": "lettre"
+        },
+        {
+          "en": "history",
+          "ipa": "/ˈhɪstri/",
+          "fr": "histoire"
+        },
+        {
+          "en": "geography",
+          "ipa": "/dʒiˈɒɡrəfi/",
+          "fr": "géographie"
+        },
+        {
+          "en": "maths",
+          "ipa": "/mæθs/",
+          "fr": "mathématiques"
+        },
+        {
+          "en": "science",
+          "ipa": "/ˈsaɪəns/",
+          "fr": "science"
+        },
+        {
+          "en": "scholarship",
+          "ipa": "/ˈskɒləʃɪp/",
+          "fr": "bourse d'études"
+        },
+        {
+          "en": "research",
+          "ipa": "/rɪˈsɜːtʃ/",
+          "fr": "recherche"
+        },
+        {
+          "en": "lecture",
+          "ipa": "/ˈlektʃə/",
+          "fr": "cours magistral"
+        },
+        {
+          "en": "professor",
+          "ipa": "/prəˈfesə/",
+          "fr": "professeur d'université"
+        },
+        {
+          "en": "graduate",
+          "ipa": "/ˈɡrædʒuət/",
+          "fr": "diplômé"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "theme": "La technologie et le numérique",
+      "words": [
+        {
+          "en": "technology",
+          "ipa": "/tekˈnɒlədʒi/",
+          "fr": "technologie"
+        },
+        {
+          "en": "computer",
+          "ipa": "/kəmˈpjuːtə/",
+          "fr": "ordinateur"
+        },
+        {
+          "en": "laptop",
+          "ipa": "/ˈlæptɒp/",
+          "fr": "ordinateur portable"
+        },
+        {
+          "en": "screen",
+          "ipa": "/skriːn/",
+          "fr": "écran"
+        },
+        {
+          "en": "keyboard",
+          "ipa": "/ˈkiːbɔːd/",
+          "fr": "clavier"
+        },
+        {
+          "en": "mouse",
+          "ipa": "/maʊs/",
+          "fr": "souris"
+        },
+        {
+          "en": "printer",
+          "ipa": "/ˈprɪntə/",
+          "fr": "imprimante"
+        },
+        {
+          "en": "software",
+          "ipa": "/ˈsɒftweə/",
+          "fr": "logiciel"
+        },
+        {
+          "en": "hardware",
+          "ipa": "/ˈhɑːdweə/",
+          "fr": "matériel informatique"
+        },
+        {
+          "en": "program",
+          "ipa": "/ˈprəʊɡræm/",
+          "fr": "programme"
+        },
+        {
+          "en": "app",
+          "ipa": "/æp/",
+          "fr": "application"
+        },
+        {
+          "en": "file",
+          "ipa": "/faɪl/",
+          "fr": "fichier"
+        },
+        {
+          "en": "folder",
+          "ipa": "/ˈfəʊldə/",
+          "fr": "dossier"
+        },
+        {
+          "en": "data",
+          "ipa": "/ˈdeɪtə/",
+          "fr": "données"
+        },
+        {
+          "en": "memory",
+          "ipa": "/ˈmeməri/",
+          "fr": "mémoire"
+        },
+        {
+          "en": "network",
+          "ipa": "/ˈnetwɜːk/",
+          "fr": "réseau"
+        },
+        {
+          "en": "internet",
+          "ipa": "/ˈɪntənet/",
+          "fr": "internet"
+        },
+        {
+          "en": "website",
+          "ipa": "/ˈwebsaɪt/",
+          "fr": "site web"
+        },
+        {
+          "en": "browser",
+          "ipa": "/ˈbraʊzə/",
+          "fr": "navigateur"
+        },
+        {
+          "en": "link",
+          "ipa": "/lɪŋk/",
+          "fr": "lien"
+        },
+        {
+          "en": "email",
+          "ipa": "/ˈiːmeɪl/",
+          "fr": "courriel, e-mail"
+        },
+        {
+          "en": "password",
+          "ipa": "/ˈpɑːswɜːd/",
+          "fr": "mot de passe"
+        },
+        {
+          "en": "username",
+          "ipa": "/ˈjuːzəneɪm/",
+          "fr": "nom d'utilisateur"
+        },
+        {
+          "en": "account",
+          "ipa": "/əˈkaʊnt/",
+          "fr": "compte"
+        },
+        {
+          "en": "download",
+          "ipa": "/ˌdaʊnˈləʊd/",
+          "fr": "télécharger"
+        },
+        {
+          "en": "upload",
+          "ipa": "/ˌʌpˈləʊd/",
+          "fr": "téléverser"
+        },
+        {
+          "en": "click",
+          "ipa": "/klɪk/",
+          "fr": "cliquer"
+        },
+        {
+          "en": "type",
+          "ipa": "/taɪp/",
+          "fr": "taper, type"
+        },
+        {
+          "en": "delete",
+          "ipa": "/dɪˈliːt/",
+          "fr": "supprimer"
+        },
+        {
+          "en": "copy",
+          "ipa": "/ˈkɒpi/",
+          "fr": "copier, copie"
+        },
+        {
+          "en": "paste",
+          "ipa": "/peɪst/",
+          "fr": "coller"
+        },
+        {
+          "en": "install",
+          "ipa": "/ɪnˈstɔːl/",
+          "fr": "installer"
+        },
+        {
+          "en": "update",
+          "ipa": "/ˌʌpˈdeɪt/",
+          "fr": "mettre à jour"
+        },
+        {
+          "en": "device",
+          "ipa": "/dɪˈvaɪs/",
+          "fr": "appareil"
+        },
+        {
+          "en": "smartphone",
+          "ipa": "/ˈsmɑːtfəʊn/",
+          "fr": "smartphone"
+        },
+        {
+          "en": "tablet",
+          "ipa": "/ˈtæblət/",
+          "fr": "tablette"
+        },
+        {
+          "en": "charger",
+          "ipa": "/ˈtʃɑːdʒə/",
+          "fr": "chargeur"
+        },
+        {
+          "en": "battery",
+          "ipa": "/ˈbætəri/",
+          "fr": "batterie, pile"
+        },
+        {
+          "en": "cable",
+          "ipa": "/ˈkeɪbl/",
+          "fr": "câble"
+        },
+        {
+          "en": "wireless",
+          "ipa": "/ˈwaɪələs/",
+          "fr": "sans fil"
+        },
+        {
+          "en": "signal",
+          "ipa": "/ˈsɪɡnəl/",
+          "fr": "signal"
+        },
+        {
+          "en": "server",
+          "ipa": "/ˈsɜːvə/",
+          "fr": "serveur"
+        },
+        {
+          "en": "cloud",
+          "ipa": "/klaʊd/",
+          "fr": "nuage, cloud"
+        },
+        {
+          "en": "security",
+          "ipa": "/sɪˈkjʊərəti/",
+          "fr": "sécurité"
+        },
+        {
+          "en": "bug",
+          "ipa": "/bʌɡ/",
+          "fr": "bogue, insecte"
+        },
+        {
+          "en": "code",
+          "ipa": "/kəʊd/",
+          "fr": "code"
+        },
+        {
+          "en": "robot",
+          "ipa": "/ˈrəʊbɒt/",
+          "fr": "robot"
+        },
+        {
+          "en": "artificial intelligence",
+          "ipa": "/ˌɑːtɪˈfɪʃl ɪnˈtelɪdʒəns/",
+          "fr": "intelligence artificielle"
+        },
+        {
+          "en": "digital",
+          "ipa": "/ˈdɪdʒɪtl/",
+          "fr": "numérique"
+        },
+        {
+          "en": "online",
+          "ipa": "/ˌɒnˈlaɪn/",
+          "fr": "en ligne"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "theme": "Les médias et la communication",
+      "words": [
+        {
+          "en": "news",
+          "ipa": "/njuːz/",
+          "fr": "nouvelles, actualités"
+        },
+        {
+          "en": "newspaper",
+          "ipa": "/ˈnjuːspeɪpə/",
+          "fr": "journal"
+        },
+        {
+          "en": "magazine",
+          "ipa": "/ˌmæɡəˈziːn/",
+          "fr": "magazine"
+        },
+        {
+          "en": "article",
+          "ipa": "/ˈɑːtɪkl/",
+          "fr": "article"
+        },
+        {
+          "en": "headline",
+          "ipa": "/ˈhedlaɪn/",
+          "fr": "titre, gros titre"
+        },
+        {
+          "en": "report",
+          "ipa": "/rɪˈpɔːt/",
+          "fr": "rapport, reportage"
+        },
+        {
+          "en": "story",
+          "ipa": "/ˈstɔːri/",
+          "fr": "histoire, récit"
+        },
+        {
+          "en": "information",
+          "ipa": "/ˌɪnfəˈmeɪʃn/",
+          "fr": "information"
+        },
+        {
+          "en": "message",
+          "ipa": "/ˈmesɪdʒ/",
+          "fr": "message"
+        },
+        {
+          "en": "phone",
+          "ipa": "/fəʊn/",
+          "fr": "téléphone"
+        },
+        {
+          "en": "mobile",
+          "ipa": "/ˈməʊbaɪl/",
+          "fr": "portable"
+        },
+        {
+          "en": "text",
+          "ipa": "/tekst/",
+          "fr": "texto, texte"
+        },
+        {
+          "en": "radio",
+          "ipa": "/ˈreɪdiəʊ/",
+          "fr": "radio"
+        },
+        {
+          "en": "television",
+          "ipa": "/ˈtelɪvɪʒn/",
+          "fr": "télévision"
+        },
+        {
+          "en": "channel",
+          "ipa": "/ˈtʃænl/",
+          "fr": "chaîne"
+        },
+        {
+          "en": "programme",
+          "ipa": "/ˈprəʊɡræm/",
+          "fr": "émission"
+        },
+        {
+          "en": "series",
+          "ipa": "/ˈsɪəriːz/",
+          "fr": "série"
+        },
+        {
+          "en": "film",
+          "ipa": "/fɪlm/",
+          "fr": "film"
+        },
+        {
+          "en": "advert",
+          "ipa": "/ˈædvɜːt/",
+          "fr": "publicité"
+        },
+        {
+          "en": "audience",
+          "ipa": "/ˈɔːdiəns/",
+          "fr": "public, audience"
+        },
+        {
+          "en": "viewer",
+          "ipa": "/ˈvjuːə/",
+          "fr": "téléspectateur"
+        },
+        {
+          "en": "reader",
+          "ipa": "/ˈriːdə/",
+          "fr": "lecteur"
+        },
+        {
+          "en": "editor",
+          "ipa": "/ˈedɪtə/",
+          "fr": "rédacteur en chef"
+        },
+        {
+          "en": "press",
+          "ipa": "/pres/",
+          "fr": "presse, appuyer"
+        },
+        {
+          "en": "media",
+          "ipa": "/ˈmiːdiə/",
+          "fr": "médias"
+        },
+        {
+          "en": "broadcast",
+          "ipa": "/ˈbrɔːdkɑːst/",
+          "fr": "diffuser, émission"
+        },
+        {
+          "en": "microphone",
+          "ipa": "/ˈmaɪkrəfəʊn/",
+          "fr": "microphone, micro"
+        },
+        {
+          "en": "record",
+          "ipa": "/rɪˈkɔːd/",
+          "fr": "enregistrer"
+        },
+        {
+          "en": "publish",
+          "ipa": "/ˈpʌblɪʃ/",
+          "fr": "publier"
+        },
+        {
+          "en": "post",
+          "ipa": "/pəʊst/",
+          "fr": "publier, courrier"
+        },
+        {
+          "en": "comment",
+          "ipa": "/ˈkɒment/",
+          "fr": "commentaire"
+        },
+        {
+          "en": "follower",
+          "ipa": "/ˈfɒləʊə/",
+          "fr": "abonné"
+        },
+        {
+          "en": "social media",
+          "ipa": "/ˌsəʊʃl ˈmiːdiə/",
+          "fr": "réseaux sociaux"
+        },
+        {
+          "en": "opinion",
+          "ipa": "/əˈpɪnjən/",
+          "fr": "opinion"
+        },
+        {
+          "en": "debate",
+          "ipa": "/dɪˈbeɪt/",
+          "fr": "débat"
+        },
+        {
+          "en": "rumour",
+          "ipa": "/ˈruːmə/",
+          "fr": "rumeur"
+        },
+        {
+          "en": "fact",
+          "ipa": "/fækt/",
+          "fr": "fait"
+        },
+        {
+          "en": "truth",
+          "ipa": "/truːθ/",
+          "fr": "vérité"
+        },
+        {
+          "en": "source",
+          "ipa": "/sɔːs/",
+          "fr": "source"
+        },
+        {
+          "en": "influence",
+          "ipa": "/ˈɪnfluəns/",
+          "fr": "influence"
+        },
+        {
+          "en": "communication",
+          "ipa": "/kəˌmjuːnɪˈkeɪʃn/",
+          "fr": "communication"
+        },
+        {
+          "en": "announce",
+          "ipa": "/əˈnaʊns/",
+          "fr": "annoncer"
+        },
+        {
+          "en": "inform",
+          "ipa": "/ɪnˈfɔːm/",
+          "fr": "informer"
+        },
+        {
+          "en": "warn",
+          "ipa": "/wɔːn/",
+          "fr": "avertir"
+        },
+        {
+          "en": "advertise",
+          "ipa": "/ˈædvətaɪz/",
+          "fr": "faire de la publicité"
+        },
+        {
+          "en": "subscribe",
+          "ipa": "/səbˈskraɪb/",
+          "fr": "s'abonner"
+        },
+        {
+          "en": "photograph",
+          "ipa": "/ˈfəʊtəɡrɑːf/",
+          "fr": "photographie"
+        },
+        {
+          "en": "camera",
+          "ipa": "/ˈkæmərə/",
+          "fr": "appareil photo"
+        },
+        {
+          "en": "video",
+          "ipa": "/ˈvɪdiəʊ/",
+          "fr": "vidéo"
+        },
+        {
+          "en": "podcast",
+          "ipa": "/ˈpɒdkɑːst/",
+          "fr": "podcast"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "theme": "La nature et l'environnement",
+      "words": [
+        {
+          "en": "nature",
+          "ipa": "/ˈneɪtʃə/",
+          "fr": "nature"
+        },
+        {
+          "en": "environment",
+          "ipa": "/ɪnˈvaɪrənmənt/",
+          "fr": "environnement"
+        },
+        {
+          "en": "earth",
+          "ipa": "/ɜːθ/",
+          "fr": "terre (planète)"
+        },
+        {
+          "en": "world",
+          "ipa": "/wɜːld/",
+          "fr": "monde"
+        },
+        {
+          "en": "land",
+          "ipa": "/lænd/",
+          "fr": "terre, terrain"
+        },
+        {
+          "en": "ground",
+          "ipa": "/ɡraʊnd/",
+          "fr": "sol"
+        },
+        {
+          "en": "soil",
+          "ipa": "/sɔɪl/",
+          "fr": "terre (agricole)"
+        },
+        {
+          "en": "sea",
+          "ipa": "/siː/",
+          "fr": "mer"
+        },
+        {
+          "en": "ocean",
+          "ipa": "/ˈəʊʃn/",
+          "fr": "océan"
+        },
+        {
+          "en": "lake",
+          "ipa": "/leɪk/",
+          "fr": "lac"
+        },
+        {
+          "en": "river",
+          "ipa": "/ˈrɪvə/",
+          "fr": "rivière, fleuve"
+        },
+        {
+          "en": "stream",
+          "ipa": "/striːm/",
+          "fr": "ruisseau"
+        },
+        {
+          "en": "beach",
+          "ipa": "/biːtʃ/",
+          "fr": "plage"
+        },
+        {
+          "en": "coast",
+          "ipa": "/kəʊst/",
+          "fr": "côte"
+        },
+        {
+          "en": "island",
+          "ipa": "/ˈaɪlənd/",
+          "fr": "île"
+        },
+        {
+          "en": "mountain",
+          "ipa": "/ˈmaʊntɪn/",
+          "fr": "montagne"
+        },
+        {
+          "en": "hill",
+          "ipa": "/hɪl/",
+          "fr": "colline"
+        },
+        {
+          "en": "valley",
+          "ipa": "/ˈvæli/",
+          "fr": "vallée"
+        },
+        {
+          "en": "forest",
+          "ipa": "/ˈfɒrɪst/",
+          "fr": "forêt"
+        },
+        {
+          "en": "wood",
+          "ipa": "/wʊd/",
+          "fr": "bois"
+        },
+        {
+          "en": "field",
+          "ipa": "/fiːld/",
+          "fr": "champ, domaine"
+        },
+        {
+          "en": "desert",
+          "ipa": "/ˈdezət/",
+          "fr": "désert"
+        },
+        {
+          "en": "cave",
+          "ipa": "/keɪv/",
+          "fr": "grotte"
+        },
+        {
+          "en": "rock",
+          "ipa": "/rɒk/",
+          "fr": "rocher"
+        },
+        {
+          "en": "stone",
+          "ipa": "/stəʊn/",
+          "fr": "pierre"
+        },
+        {
+          "en": "sand",
+          "ipa": "/sænd/",
+          "fr": "sable"
+        },
+        {
+          "en": "mud",
+          "ipa": "/mʌd/",
+          "fr": "boue"
+        },
+        {
+          "en": "grass",
+          "ipa": "/ɡrɑːs/",
+          "fr": "herbe"
+        },
+        {
+          "en": "tree",
+          "ipa": "/triː/",
+          "fr": "arbre"
+        },
+        {
+          "en": "leaf",
+          "ipa": "/liːf/",
+          "fr": "feuille"
+        },
+        {
+          "en": "branch",
+          "ipa": "/brɑːntʃ/",
+          "fr": "branche"
+        },
+        {
+          "en": "root",
+          "ipa": "/ruːt/",
+          "fr": "racine"
+        },
+        {
+          "en": "flower",
+          "ipa": "/ˈflaʊə/",
+          "fr": "fleur"
+        },
+        {
+          "en": "plant",
+          "ipa": "/plɑːnt/",
+          "fr": "plante, planter"
+        },
+        {
+          "en": "seed",
+          "ipa": "/siːd/",
+          "fr": "graine"
+        },
+        {
+          "en": "fire",
+          "ipa": "/ˈfaɪə/",
+          "fr": "feu"
+        },
+        {
+          "en": "air",
+          "ipa": "/eə/",
+          "fr": "air"
+        },
+        {
+          "en": "pollution",
+          "ipa": "/pəˈluːʃn/",
+          "fr": "pollution"
+        },
+        {
+          "en": "waste",
+          "ipa": "/weɪst/",
+          "fr": "déchets, gaspiller"
+        },
+        {
+          "en": "rubbish",
+          "ipa": "/ˈrʌbɪʃ/",
+          "fr": "ordures"
+        },
+        {
+          "en": "recycle",
+          "ipa": "/ˌriːˈsaɪkl/",
+          "fr": "recycler"
+        },
+        {
+          "en": "climate",
+          "ipa": "/ˈklaɪmət/",
+          "fr": "climat"
+        },
+        {
+          "en": "energy",
+          "ipa": "/ˈenədʒi/",
+          "fr": "énergie"
+        },
+        {
+          "en": "nuclear",
+          "ipa": "/ˈnjuːkliə/",
+          "fr": "nucléaire"
+        },
+        {
+          "en": "coal",
+          "ipa": "/kəʊl/",
+          "fr": "charbon"
+        },
+        {
+          "en": "species",
+          "ipa": "/ˈspiːʃiːz/",
+          "fr": "espèce"
+        },
+        {
+          "en": "wildlife",
+          "ipa": "/ˈwaɪldlaɪf/",
+          "fr": "faune sauvage"
+        },
+        {
+          "en": "natural",
+          "ipa": "/ˈnætʃrəl/",
+          "fr": "naturel"
+        },
+        {
+          "en": "conservation",
+          "ipa": "/ˌkɒnsəˈveɪʃn/",
+          "fr": "protection de la nature"
+        },
+        {
+          "en": "damage",
+          "ipa": "/ˈdæmɪdʒ/",
+          "fr": "dégâts, endommager"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "theme": "Les animaux",
+      "words": [
+        {
+          "en": "animal",
+          "ipa": "/ˈænɪml/",
+          "fr": "animal"
+        },
+        {
+          "en": "pet",
+          "ipa": "/pet/",
+          "fr": "animal de compagnie"
+        },
+        {
+          "en": "dog",
+          "ipa": "/dɒɡ/",
+          "fr": "chien"
+        },
+        {
+          "en": "cat",
+          "ipa": "/kæt/",
+          "fr": "chat"
+        },
+        {
+          "en": "horse",
+          "ipa": "/hɔːs/",
+          "fr": "cheval"
+        },
+        {
+          "en": "cow",
+          "ipa": "/kaʊ/",
+          "fr": "vache"
+        },
+        {
+          "en": "pig",
+          "ipa": "/pɪɡ/",
+          "fr": "cochon"
+        },
+        {
+          "en": "sheep",
+          "ipa": "/ʃiːp/",
+          "fr": "mouton"
+        },
+        {
+          "en": "goat",
+          "ipa": "/ɡəʊt/",
+          "fr": "chèvre"
+        },
+        {
+          "en": "rabbit",
+          "ipa": "/ˈræbɪt/",
+          "fr": "lapin"
+        },
+        {
+          "en": "rat",
+          "ipa": "/ræt/",
+          "fr": "rat"
+        },
+        {
+          "en": "bird",
+          "ipa": "/bɜːd/",
+          "fr": "oiseau"
+        },
+        {
+          "en": "hen",
+          "ipa": "/hen/",
+          "fr": "poule"
+        },
+        {
+          "en": "duck",
+          "ipa": "/dʌk/",
+          "fr": "canard"
+        },
+        {
+          "en": "goose",
+          "ipa": "/ɡuːs/",
+          "fr": "oie"
+        },
+        {
+          "en": "eagle",
+          "ipa": "/ˈiːɡl/",
+          "fr": "aigle"
+        },
+        {
+          "en": "owl",
+          "ipa": "/aʊl/",
+          "fr": "hibou"
+        },
+        {
+          "en": "pigeon",
+          "ipa": "/ˈpɪdʒɪn/",
+          "fr": "pigeon"
+        },
+        {
+          "en": "lion",
+          "ipa": "/ˈlaɪən/",
+          "fr": "lion"
+        },
+        {
+          "en": "tiger",
+          "ipa": "/ˈtaɪɡə/",
+          "fr": "tigre"
+        },
+        {
+          "en": "bear",
+          "ipa": "/beə/",
+          "fr": "ours, supporter"
+        },
+        {
+          "en": "wolf",
+          "ipa": "/wʊlf/",
+          "fr": "loup"
+        },
+        {
+          "en": "fox",
+          "ipa": "/fɒks/",
+          "fr": "renard"
+        },
+        {
+          "en": "deer",
+          "ipa": "/dɪə/",
+          "fr": "cerf, biche"
+        },
+        {
+          "en": "monkey",
+          "ipa": "/ˈmʌŋki/",
+          "fr": "singe"
+        },
+        {
+          "en": "elephant",
+          "ipa": "/ˈelɪfənt/",
+          "fr": "éléphant"
+        },
+        {
+          "en": "giraffe",
+          "ipa": "/dʒəˈrɑːf/",
+          "fr": "girafe"
+        },
+        {
+          "en": "snake",
+          "ipa": "/sneɪk/",
+          "fr": "serpent"
+        },
+        {
+          "en": "frog",
+          "ipa": "/frɒɡ/",
+          "fr": "grenouille"
+        },
+        {
+          "en": "turtle",
+          "ipa": "/ˈtɜːtl/",
+          "fr": "tortue"
+        },
+        {
+          "en": "whale",
+          "ipa": "/weɪl/",
+          "fr": "baleine"
+        },
+        {
+          "en": "dolphin",
+          "ipa": "/ˈdɒlfɪn/",
+          "fr": "dauphin"
+        },
+        {
+          "en": "shark",
+          "ipa": "/ʃɑːk/",
+          "fr": "requin"
+        },
+        {
+          "en": "insect",
+          "ipa": "/ˈɪnsekt/",
+          "fr": "insecte"
+        },
+        {
+          "en": "bee",
+          "ipa": "/biː/",
+          "fr": "abeille"
+        },
+        {
+          "en": "ant",
+          "ipa": "/ænt/",
+          "fr": "fourmi"
+        },
+        {
+          "en": "butterfly",
+          "ipa": "/ˈbʌtəflaɪ/",
+          "fr": "papillon"
+        },
+        {
+          "en": "spider",
+          "ipa": "/ˈspaɪdə/",
+          "fr": "araignée"
+        },
+        {
+          "en": "mosquito",
+          "ipa": "/məˈskiːtəʊ/",
+          "fr": "moustique"
+        },
+        {
+          "en": "worm",
+          "ipa": "/wɜːm/",
+          "fr": "ver"
+        },
+        {
+          "en": "tail",
+          "ipa": "/teɪl/",
+          "fr": "queue"
+        },
+        {
+          "en": "wing",
+          "ipa": "/wɪŋ/",
+          "fr": "aile"
+        },
+        {
+          "en": "feather",
+          "ipa": "/ˈfeðə/",
+          "fr": "plume"
+        },
+        {
+          "en": "fur",
+          "ipa": "/fɜː/",
+          "fr": "fourrure, pelage"
+        },
+        {
+          "en": "paw",
+          "ipa": "/pɔː/",
+          "fr": "patte"
+        },
+        {
+          "en": "horn",
+          "ipa": "/hɔːn/",
+          "fr": "corne"
+        },
+        {
+          "en": "nest",
+          "ipa": "/nest/",
+          "fr": "nid"
+        },
+        {
+          "en": "cage",
+          "ipa": "/keɪdʒ/",
+          "fr": "cage"
+        },
+        {
+          "en": "zoo",
+          "ipa": "/zuː/",
+          "fr": "zoo"
+        },
+        {
+          "en": "farm",
+          "ipa": "/fɑːm/",
+          "fr": "ferme"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "theme": "La météo, le ciel et les saisons",
+      "words": [
+        {
+          "en": "weather",
+          "ipa": "/ˈweðə/",
+          "fr": "temps (météo)"
+        },
+        {
+          "en": "sun",
+          "ipa": "/sʌn/",
+          "fr": "soleil"
+        },
+        {
+          "en": "sunny",
+          "ipa": "/ˈsʌni/",
+          "fr": "ensoleillé"
+        },
+        {
+          "en": "rain",
+          "ipa": "/reɪn/",
+          "fr": "pluie, pleuvoir"
+        },
+        {
+          "en": "rainy",
+          "ipa": "/ˈreɪni/",
+          "fr": "pluvieux"
+        },
+        {
+          "en": "cloudy",
+          "ipa": "/ˈklaʊdi/",
+          "fr": "nuageux"
+        },
+        {
+          "en": "wind",
+          "ipa": "/wɪnd/",
+          "fr": "vent"
+        },
+        {
+          "en": "windy",
+          "ipa": "/ˈwɪndi/",
+          "fr": "venteux"
+        },
+        {
+          "en": "snow",
+          "ipa": "/snəʊ/",
+          "fr": "neige, neiger"
+        },
+        {
+          "en": "ice",
+          "ipa": "/aɪs/",
+          "fr": "glace"
+        },
+        {
+          "en": "storm",
+          "ipa": "/stɔːm/",
+          "fr": "tempête, orage"
+        },
+        {
+          "en": "thunder",
+          "ipa": "/ˈθʌndə/",
+          "fr": "tonnerre"
+        },
+        {
+          "en": "lightning",
+          "ipa": "/ˈlaɪtnɪŋ/",
+          "fr": "éclair, foudre"
+        },
+        {
+          "en": "fog",
+          "ipa": "/fɒɡ/",
+          "fr": "brouillard"
+        },
+        {
+          "en": "mist",
+          "ipa": "/mɪst/",
+          "fr": "brume"
+        },
+        {
+          "en": "drizzle",
+          "ipa": "/ˈdrɪzl/",
+          "fr": "bruine"
+        },
+        {
+          "en": "temperature",
+          "ipa": "/ˈtemprətʃə/",
+          "fr": "température"
+        },
+        {
+          "en": "forecast",
+          "ipa": "/ˈfɔːkɑːst/",
+          "fr": "prévisions"
+        },
+        {
+          "en": "hot",
+          "ipa": "/hɒt/",
+          "fr": "chaud"
+        },
+        {
+          "en": "warm",
+          "ipa": "/wɔːm/",
+          "fr": "tiède, doux"
+        },
+        {
+          "en": "cool",
+          "ipa": "/kuːl/",
+          "fr": "frais"
+        },
+        {
+          "en": "chilly",
+          "ipa": "/ˈtʃɪli/",
+          "fr": "frisquet"
+        },
+        {
+          "en": "freezing",
+          "ipa": "/ˈfriːzɪŋ/",
+          "fr": "glacial"
+        },
+        {
+          "en": "dry",
+          "ipa": "/draɪ/",
+          "fr": "sec"
+        },
+        {
+          "en": "wet",
+          "ipa": "/wet/",
+          "fr": "mouillé, humide"
+        },
+        {
+          "en": "humid",
+          "ipa": "/ˈhjuːmɪd/",
+          "fr": "humide (lourd)"
+        },
+        {
+          "en": "sky",
+          "ipa": "/skaɪ/",
+          "fr": "ciel"
+        },
+        {
+          "en": "star",
+          "ipa": "/stɑː/",
+          "fr": "étoile"
+        },
+        {
+          "en": "moon",
+          "ipa": "/muːn/",
+          "fr": "lune"
+        },
+        {
+          "en": "planet",
+          "ipa": "/ˈplænɪt/",
+          "fr": "planète"
+        },
+        {
+          "en": "space",
+          "ipa": "/speɪs/",
+          "fr": "espace"
+        },
+        {
+          "en": "sunrise",
+          "ipa": "/ˈsʌnraɪz/",
+          "fr": "lever du soleil"
+        },
+        {
+          "en": "sunset",
+          "ipa": "/ˈsʌnset/",
+          "fr": "coucher du soleil"
+        },
+        {
+          "en": "sunshine",
+          "ipa": "/ˈsʌnʃaɪn/",
+          "fr": "soleil (lumière)"
+        },
+        {
+          "en": "shadow",
+          "ipa": "/ˈʃædəʊ/",
+          "fr": "ombre"
+        },
+        {
+          "en": "rainbow",
+          "ipa": "/ˈreɪnbəʊ/",
+          "fr": "arc-en-ciel"
+        },
+        {
+          "en": "season",
+          "ipa": "/ˈsiːzn/",
+          "fr": "saison"
+        },
+        {
+          "en": "spring",
+          "ipa": "/sprɪŋ/",
+          "fr": "printemps"
+        },
+        {
+          "en": "summer",
+          "ipa": "/ˈsʌmə/",
+          "fr": "été"
+        },
+        {
+          "en": "autumn",
+          "ipa": "/ˈɔːtəm/",
+          "fr": "automne"
+        },
+        {
+          "en": "winter",
+          "ipa": "/ˈwɪntə/",
+          "fr": "hiver"
+        },
+        {
+          "en": "flood",
+          "ipa": "/flʌd/",
+          "fr": "inondation"
+        },
+        {
+          "en": "drought",
+          "ipa": "/draʊt/",
+          "fr": "sécheresse"
+        },
+        {
+          "en": "heat",
+          "ipa": "/hiːt/",
+          "fr": "chaleur"
+        },
+        {
+          "en": "wave",
+          "ipa": "/weɪv/",
+          "fr": "vague, faire signe"
+        },
+        {
+          "en": "breeze",
+          "ipa": "/briːz/",
+          "fr": "brise"
+        },
+        {
+          "en": "melt",
+          "ipa": "/melt/",
+          "fr": "fondre"
+        },
+        {
+          "en": "blow",
+          "ipa": "/bləʊ/",
+          "fr": "souffler"
+        },
+        {
+          "en": "shine",
+          "ipa": "/ʃaɪn/",
+          "fr": "briller"
+        },
+        {
+          "en": "clear",
+          "ipa": "/klɪə/",
+          "fr": "dégagé, clair"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "theme": "Le temps qui passe : dates et fréquence",
+      "words": [
+        {
+          "en": "time",
+          "ipa": "/taɪm/",
+          "fr": "temps, fois"
+        },
+        {
+          "en": "day",
+          "ipa": "/deɪ/",
+          "fr": "jour"
+        },
+        {
+          "en": "night",
+          "ipa": "/naɪt/",
+          "fr": "nuit"
+        },
+        {
+          "en": "morning",
+          "ipa": "/ˈmɔːnɪŋ/",
+          "fr": "matin"
+        },
+        {
+          "en": "afternoon",
+          "ipa": "/ˌɑːftəˈnuːn/",
+          "fr": "après-midi"
+        },
+        {
+          "en": "evening",
+          "ipa": "/ˈiːvnɪŋ/",
+          "fr": "soir"
+        },
+        {
+          "en": "today",
+          "ipa": "/təˈdeɪ/",
+          "fr": "aujourd'hui"
+        },
+        {
+          "en": "tomorrow",
+          "ipa": "/təˈmɒrəʊ/",
+          "fr": "demain"
+        },
+        {
+          "en": "yesterday",
+          "ipa": "/ˈjestədeɪ/",
+          "fr": "hier"
+        },
+        {
+          "en": "week",
+          "ipa": "/wiːk/",
+          "fr": "semaine"
+        },
+        {
+          "en": "weekend",
+          "ipa": "/ˌwiːkˈend/",
+          "fr": "week-end"
+        },
+        {
+          "en": "month",
+          "ipa": "/mʌnθ/",
+          "fr": "mois"
+        },
+        {
+          "en": "year",
+          "ipa": "/jɪə/",
+          "fr": "année"
+        },
+        {
+          "en": "century",
+          "ipa": "/ˈsentʃəri/",
+          "fr": "siècle"
+        },
+        {
+          "en": "hour",
+          "ipa": "/ˈaʊə/",
+          "fr": "heure"
+        },
+        {
+          "en": "minute",
+          "ipa": "/ˈmɪnɪt/",
+          "fr": "minute"
+        },
+        {
+          "en": "second",
+          "ipa": "/ˈsekənd/",
+          "fr": "seconde, deuxième"
+        },
+        {
+          "en": "moment",
+          "ipa": "/ˈməʊmənt/",
+          "fr": "moment"
+        },
+        {
+          "en": "Monday",
+          "ipa": "/ˈmʌndeɪ/",
+          "fr": "lundi"
+        },
+        {
+          "en": "Tuesday",
+          "ipa": "/ˈtjuːzdeɪ/",
+          "fr": "mardi"
+        },
+        {
+          "en": "Wednesday",
+          "ipa": "/ˈwenzdeɪ/",
+          "fr": "mercredi"
+        },
+        {
+          "en": "Thursday",
+          "ipa": "/ˈθɜːzdeɪ/",
+          "fr": "jeudi"
+        },
+        {
+          "en": "Friday",
+          "ipa": "/ˈfraɪdeɪ/",
+          "fr": "vendredi"
+        },
+        {
+          "en": "Saturday",
+          "ipa": "/ˈsætədeɪ/",
+          "fr": "samedi"
+        },
+        {
+          "en": "Sunday",
+          "ipa": "/ˈsʌndeɪ/",
+          "fr": "dimanche"
+        },
+        {
+          "en": "January",
+          "ipa": "/ˈdʒænjuəri/",
+          "fr": "janvier"
+        },
+        {
+          "en": "February",
+          "ipa": "/ˈfebruəri/",
+          "fr": "février"
+        },
+        {
+          "en": "March",
+          "ipa": "/mɑːtʃ/",
+          "fr": "mars"
+        },
+        {
+          "en": "April",
+          "ipa": "/ˈeɪprəl/",
+          "fr": "avril"
+        },
+        {
+          "en": "May",
+          "ipa": "/meɪ/",
+          "fr": "mai"
+        },
+        {
+          "en": "June",
+          "ipa": "/dʒuːn/",
+          "fr": "juin"
+        },
+        {
+          "en": "July",
+          "ipa": "/dʒuˈlaɪ/",
+          "fr": "juillet"
+        },
+        {
+          "en": "August",
+          "ipa": "/ˈɔːɡəst/",
+          "fr": "août"
+        },
+        {
+          "en": "September",
+          "ipa": "/sepˈtembə/",
+          "fr": "septembre"
+        },
+        {
+          "en": "October",
+          "ipa": "/ɒkˈtəʊbə/",
+          "fr": "octobre"
+        },
+        {
+          "en": "November",
+          "ipa": "/nəʊˈvembə/",
+          "fr": "novembre"
+        },
+        {
+          "en": "December",
+          "ipa": "/dɪˈsembə/",
+          "fr": "décembre"
+        },
+        {
+          "en": "date",
+          "ipa": "/deɪt/",
+          "fr": "date, rendez-vous"
+        },
+        {
+          "en": "now",
+          "ipa": "/naʊ/",
+          "fr": "maintenant"
+        },
+        {
+          "en": "soon",
+          "ipa": "/suːn/",
+          "fr": "bientôt"
+        },
+        {
+          "en": "later",
+          "ipa": "/ˈleɪtə/",
+          "fr": "plus tard"
+        },
+        {
+          "en": "early",
+          "ipa": "/ˈɜːli/",
+          "fr": "tôt"
+        },
+        {
+          "en": "late",
+          "ipa": "/leɪt/",
+          "fr": "tard, en retard"
+        },
+        {
+          "en": "always",
+          "ipa": "/ˈɔːlweɪz/",
+          "fr": "toujours"
+        },
+        {
+          "en": "often",
+          "ipa": "/ˈɒfn/",
+          "fr": "souvent"
+        },
+        {
+          "en": "sometimes",
+          "ipa": "/ˈsʌmtaɪmz/",
+          "fr": "parfois"
+        },
+        {
+          "en": "rarely",
+          "ipa": "/ˈreəli/",
+          "fr": "rarement"
+        },
+        {
+          "en": "never",
+          "ipa": "/ˈnevə/",
+          "fr": "jamais"
+        },
+        {
+          "en": "usually",
+          "ipa": "/ˈjuːʒuəli/",
+          "fr": "d'habitude"
+        },
+        {
+          "en": "already",
+          "ipa": "/ɔːlˈredi/",
+          "fr": "déjà"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "theme": "Nombres, mesures et quantités",
+      "words": [
+        {
+          "en": "number",
+          "ipa": "/ˈnʌmbə/",
+          "fr": "nombre, numéro"
+        },
+        {
+          "en": "zero",
+          "ipa": "/ˈzɪərəʊ/",
+          "fr": "zéro"
+        },
+        {
+          "en": "one",
+          "ipa": "/wʌn/",
+          "fr": "un"
+        },
+        {
+          "en": "two",
+          "ipa": "/tuː/",
+          "fr": "deux"
+        },
+        {
+          "en": "three",
+          "ipa": "/θriː/",
+          "fr": "trois"
+        },
+        {
+          "en": "four",
+          "ipa": "/fɔː/",
+          "fr": "quatre"
+        },
+        {
+          "en": "five",
+          "ipa": "/faɪv/",
+          "fr": "cinq"
+        },
+        {
+          "en": "six",
+          "ipa": "/sɪks/",
+          "fr": "six"
+        },
+        {
+          "en": "seven",
+          "ipa": "/ˈsevn/",
+          "fr": "sept"
+        },
+        {
+          "en": "eight",
+          "ipa": "/eɪt/",
+          "fr": "huit"
+        },
+        {
+          "en": "nine",
+          "ipa": "/naɪn/",
+          "fr": "neuf"
+        },
+        {
+          "en": "ten",
+          "ipa": "/ten/",
+          "fr": "dix"
+        },
+        {
+          "en": "eleven",
+          "ipa": "/ɪˈlevn/",
+          "fr": "onze"
+        },
+        {
+          "en": "twelve",
+          "ipa": "/twelv/",
+          "fr": "douze"
+        },
+        {
+          "en": "thirteen",
+          "ipa": "/ˌθɜːˈtiːn/",
+          "fr": "treize"
+        },
+        {
+          "en": "fifteen",
+          "ipa": "/ˌfɪfˈtiːn/",
+          "fr": "quinze"
+        },
+        {
+          "en": "twenty",
+          "ipa": "/ˈtwenti/",
+          "fr": "vingt"
+        },
+        {
+          "en": "thirty",
+          "ipa": "/ˈθɜːti/",
+          "fr": "trente"
+        },
+        {
+          "en": "forty",
+          "ipa": "/ˈfɔːti/",
+          "fr": "quarante"
+        },
+        {
+          "en": "fifty",
+          "ipa": "/ˈfɪfti/",
+          "fr": "cinquante"
+        },
+        {
+          "en": "hundred",
+          "ipa": "/ˈhʌndrəd/",
+          "fr": "cent"
+        },
+        {
+          "en": "thousand",
+          "ipa": "/ˈθaʊznd/",
+          "fr": "mille"
+        },
+        {
+          "en": "million",
+          "ipa": "/ˈmɪljən/",
+          "fr": "million"
+        },
+        {
+          "en": "billion",
+          "ipa": "/ˈbɪljən/",
+          "fr": "milliard"
+        },
+        {
+          "en": "first",
+          "ipa": "/fɜːst/",
+          "fr": "premier"
+        },
+        {
+          "en": "third",
+          "ipa": "/θɜːd/",
+          "fr": "troisième"
+        },
+        {
+          "en": "last",
+          "ipa": "/lɑːst/",
+          "fr": "dernier, durer"
+        },
+        {
+          "en": "next",
+          "ipa": "/nekst/",
+          "fr": "prochain, suivant"
+        },
+        {
+          "en": "half",
+          "ipa": "/hɑːf/",
+          "fr": "moitié, demi"
+        },
+        {
+          "en": "quarter",
+          "ipa": "/ˈkwɔːtə/",
+          "fr": "quart"
+        },
+        {
+          "en": "double",
+          "ipa": "/ˈdʌbl/",
+          "fr": "double"
+        },
+        {
+          "en": "pair",
+          "ipa": "/peə/",
+          "fr": "paire"
+        },
+        {
+          "en": "dozen",
+          "ipa": "/ˈdʌzn/",
+          "fr": "douzaine"
+        },
+        {
+          "en": "count",
+          "ipa": "/kaʊnt/",
+          "fr": "compter"
+        },
+        {
+          "en": "measure",
+          "ipa": "/ˈmeʒə/",
+          "fr": "mesurer"
+        },
+        {
+          "en": "length",
+          "ipa": "/leŋθ/",
+          "fr": "longueur"
+        },
+        {
+          "en": "width",
+          "ipa": "/wɪdθ/",
+          "fr": "largeur"
+        },
+        {
+          "en": "height",
+          "ipa": "/haɪt/",
+          "fr": "hauteur"
+        },
+        {
+          "en": "depth",
+          "ipa": "/depθ/",
+          "fr": "profondeur"
+        },
+        {
+          "en": "weight",
+          "ipa": "/weɪt/",
+          "fr": "poids"
+        },
+        {
+          "en": "metre",
+          "ipa": "/ˈmiːtə/",
+          "fr": "mètre"
+        },
+        {
+          "en": "kilometre",
+          "ipa": "/ˈkɪləmiːtə/",
+          "fr": "kilomètre"
+        },
+        {
+          "en": "centimetre",
+          "ipa": "/ˈsentɪmiːtə/",
+          "fr": "centimètre"
+        },
+        {
+          "en": "kilo",
+          "ipa": "/ˈkiːləʊ/",
+          "fr": "kilo"
+        },
+        {
+          "en": "gram",
+          "ipa": "/ɡræm/",
+          "fr": "gramme"
+        },
+        {
+          "en": "litre",
+          "ipa": "/ˈliːtə/",
+          "fr": "litre"
+        },
+        {
+          "en": "mile",
+          "ipa": "/maɪl/",
+          "fr": "mile"
+        },
+        {
+          "en": "percentage",
+          "ipa": "/pəˈsentɪdʒ/",
+          "fr": "pourcentage"
+        },
+        {
+          "en": "average",
+          "ipa": "/ˈævərɪdʒ/",
+          "fr": "moyenne"
+        },
+        {
+          "en": "total",
+          "ipa": "/ˈtəʊtl/",
+          "fr": "total"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "theme": "Couleurs, formes et matières",
+      "words": [
+        {
+          "en": "colour",
+          "ipa": "/ˈkʌlə/",
+          "fr": "couleur"
+        },
+        {
+          "en": "red",
+          "ipa": "/red/",
+          "fr": "rouge"
+        },
+        {
+          "en": "blue",
+          "ipa": "/bluː/",
+          "fr": "bleu"
+        },
+        {
+          "en": "green",
+          "ipa": "/ɡriːn/",
+          "fr": "vert"
+        },
+        {
+          "en": "yellow",
+          "ipa": "/ˈjeləʊ/",
+          "fr": "jaune"
+        },
+        {
+          "en": "purple",
+          "ipa": "/ˈpɜːpl/",
+          "fr": "violet"
+        },
+        {
+          "en": "pink",
+          "ipa": "/pɪŋk/",
+          "fr": "rose"
+        },
+        {
+          "en": "brown",
+          "ipa": "/braʊn/",
+          "fr": "marron, brun"
+        },
+        {
+          "en": "grey",
+          "ipa": "/ɡreɪ/",
+          "fr": "gris"
+        },
+        {
+          "en": "black",
+          "ipa": "/blæk/",
+          "fr": "noir"
+        },
+        {
+          "en": "white",
+          "ipa": "/waɪt/",
+          "fr": "blanc"
+        },
+        {
+          "en": "gold",
+          "ipa": "/ɡəʊld/",
+          "fr": "or, doré"
+        },
+        {
+          "en": "silver",
+          "ipa": "/ˈsɪlvə/",
+          "fr": "argent, argenté"
+        },
+        {
+          "en": "dark",
+          "ipa": "/dɑːk/",
+          "fr": "foncé, sombre"
+        },
+        {
+          "en": "bright",
+          "ipa": "/braɪt/",
+          "fr": "vif, lumineux"
+        },
+        {
+          "en": "pale",
+          "ipa": "/peɪl/",
+          "fr": "pâle, clair"
+        },
+        {
+          "en": "shape",
+          "ipa": "/ʃeɪp/",
+          "fr": "forme"
+        },
+        {
+          "en": "circle",
+          "ipa": "/ˈsɜːkl/",
+          "fr": "cercle"
+        },
+        {
+          "en": "round",
+          "ipa": "/raʊnd/",
+          "fr": "rond"
+        },
+        {
+          "en": "triangle",
+          "ipa": "/ˈtraɪæŋɡl/",
+          "fr": "triangle"
+        },
+        {
+          "en": "rectangle",
+          "ipa": "/ˈrektæŋɡl/",
+          "fr": "rectangle"
+        },
+        {
+          "en": "line",
+          "ipa": "/laɪn/",
+          "fr": "ligne"
+        },
+        {
+          "en": "point",
+          "ipa": "/pɔɪnt/",
+          "fr": "point, pointer"
+        },
+        {
+          "en": "curve",
+          "ipa": "/kɜːv/",
+          "fr": "courbe"
+        },
+        {
+          "en": "straight",
+          "ipa": "/streɪt/",
+          "fr": "droit"
+        },
+        {
+          "en": "edge",
+          "ipa": "/edʒ/",
+          "fr": "bord"
+        },
+        {
+          "en": "side",
+          "ipa": "/saɪd/",
+          "fr": "côté"
+        },
+        {
+          "en": "surface",
+          "ipa": "/ˈsɜːfɪs/",
+          "fr": "surface"
+        },
+        {
+          "en": "material",
+          "ipa": "/məˈtɪəriəl/",
+          "fr": "matériau"
+        },
+        {
+          "en": "metal",
+          "ipa": "/ˈmetl/",
+          "fr": "métal"
+        },
+        {
+          "en": "iron",
+          "ipa": "/ˈaɪən/",
+          "fr": "fer, repasser"
+        },
+        {
+          "en": "steel",
+          "ipa": "/stiːl/",
+          "fr": "acier"
+        },
+        {
+          "en": "plastic",
+          "ipa": "/ˈplæstɪk/",
+          "fr": "plastique"
+        },
+        {
+          "en": "leather",
+          "ipa": "/ˈleðə/",
+          "fr": "cuir"
+        },
+        {
+          "en": "cotton",
+          "ipa": "/ˈkɒtn/",
+          "fr": "coton"
+        },
+        {
+          "en": "wool",
+          "ipa": "/wʊl/",
+          "fr": "laine"
+        },
+        {
+          "en": "silk",
+          "ipa": "/sɪlk/",
+          "fr": "soie"
+        },
+        {
+          "en": "paper",
+          "ipa": "/ˈpeɪpə/",
+          "fr": "papier"
+        },
+        {
+          "en": "cardboard",
+          "ipa": "/ˈkɑːdbɔːd/",
+          "fr": "carton"
+        },
+        {
+          "en": "brick",
+          "ipa": "/brɪk/",
+          "fr": "brique"
+        },
+        {
+          "en": "concrete",
+          "ipa": "/ˈkɒŋkriːt/",
+          "fr": "béton"
+        },
+        {
+          "en": "cloth",
+          "ipa": "/klɒθ/",
+          "fr": "tissu"
+        },
+        {
+          "en": "thread",
+          "ipa": "/θred/",
+          "fr": "fil"
+        },
+        {
+          "en": "soft",
+          "ipa": "/sɒft/",
+          "fr": "doux, mou"
+        },
+        {
+          "en": "hard",
+          "ipa": "/hɑːd/",
+          "fr": "dur, difficile"
+        },
+        {
+          "en": "smooth",
+          "ipa": "/smuːð/",
+          "fr": "lisse"
+        },
+        {
+          "en": "rough",
+          "ipa": "/rʌf/",
+          "fr": "rugueux, approximatif"
+        },
+        {
+          "en": "thick",
+          "ipa": "/θɪk/",
+          "fr": "épais"
+        },
+        {
+          "en": "thin",
+          "ipa": "/θɪn/",
+          "fr": "mince, fin"
+        },
+        {
+          "en": "sharp",
+          "ipa": "/ʃɑːp/",
+          "fr": "tranchant, net"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "theme": "Adjectifs descriptifs courants",
+      "words": [
+        {
+          "en": "good",
+          "ipa": "/ɡʊd/",
+          "fr": "bon"
+        },
+        {
+          "en": "bad",
+          "ipa": "/bæd/",
+          "fr": "mauvais"
+        },
+        {
+          "en": "big",
+          "ipa": "/bɪɡ/",
+          "fr": "grand, gros"
+        },
+        {
+          "en": "small",
+          "ipa": "/smɔːl/",
+          "fr": "petit"
+        },
+        {
+          "en": "large",
+          "ipa": "/lɑːdʒ/",
+          "fr": "grand, vaste"
+        },
+        {
+          "en": "long",
+          "ipa": "/lɒŋ/",
+          "fr": "long"
+        },
+        {
+          "en": "short",
+          "ipa": "/ʃɔːt/",
+          "fr": "court, petit"
+        },
+        {
+          "en": "high",
+          "ipa": "/haɪ/",
+          "fr": "haut, élevé"
+        },
+        {
+          "en": "low",
+          "ipa": "/ləʊ/",
+          "fr": "bas"
+        },
+        {
+          "en": "tall",
+          "ipa": "/tɔːl/",
+          "fr": "grand (de taille)"
+        },
+        {
+          "en": "wide",
+          "ipa": "/waɪd/",
+          "fr": "large"
+        },
+        {
+          "en": "narrow",
+          "ipa": "/ˈnærəʊ/",
+          "fr": "étroit"
+        },
+        {
+          "en": "deep",
+          "ipa": "/diːp/",
+          "fr": "profond"
+        },
+        {
+          "en": "heavy",
+          "ipa": "/ˈhevi/",
+          "fr": "lourd"
+        },
+        {
+          "en": "strong",
+          "ipa": "/strɒŋ/",
+          "fr": "fort"
+        },
+        {
+          "en": "weak",
+          "ipa": "/wiːk/",
+          "fr": "faible"
+        },
+        {
+          "en": "fast",
+          "ipa": "/fɑːst/",
+          "fr": "rapide"
+        },
+        {
+          "en": "quick",
+          "ipa": "/kwɪk/",
+          "fr": "rapide, prompt"
+        },
+        {
+          "en": "slow",
+          "ipa": "/sləʊ/",
+          "fr": "lent"
+        },
+        {
+          "en": "new",
+          "ipa": "/njuː/",
+          "fr": "nouveau"
+        },
+        {
+          "en": "old",
+          "ipa": "/əʊld/",
+          "fr": "vieux, ancien"
+        },
+        {
+          "en": "young",
+          "ipa": "/jʌŋ/",
+          "fr": "jeune"
+        },
+        {
+          "en": "modern",
+          "ipa": "/ˈmɒdn/",
+          "fr": "moderne"
+        },
+        {
+          "en": "easy",
+          "ipa": "/ˈiːzi/",
+          "fr": "facile"
+        },
+        {
+          "en": "difficult",
+          "ipa": "/ˈdɪfɪkəlt/",
+          "fr": "difficile"
+        },
+        {
+          "en": "simple",
+          "ipa": "/ˈsɪmpl/",
+          "fr": "simple"
+        },
+        {
+          "en": "important",
+          "ipa": "/ɪmˈpɔːtnt/",
+          "fr": "important"
+        },
+        {
+          "en": "useful",
+          "ipa": "/ˈjuːsfl/",
+          "fr": "utile"
+        },
+        {
+          "en": "useless",
+          "ipa": "/ˈjuːsləs/",
+          "fr": "inutile"
+        },
+        {
+          "en": "possible",
+          "ipa": "/ˈpɒsəbl/",
+          "fr": "possible"
+        },
+        {
+          "en": "impossible",
+          "ipa": "/ɪmˈpɒsəbl/",
+          "fr": "impossible"
+        },
+        {
+          "en": "true",
+          "ipa": "/truː/",
+          "fr": "vrai"
+        },
+        {
+          "en": "false",
+          "ipa": "/fɔːls/",
+          "fr": "faux"
+        },
+        {
+          "en": "right",
+          "ipa": "/raɪt/",
+          "fr": "juste, droite"
+        },
+        {
+          "en": "wrong",
+          "ipa": "/rɒŋ/",
+          "fr": "faux, mauvais"
+        },
+        {
+          "en": "same",
+          "ipa": "/seɪm/",
+          "fr": "même"
+        },
+        {
+          "en": "different",
+          "ipa": "/ˈdɪfrənt/",
+          "fr": "différent"
+        },
+        {
+          "en": "similar",
+          "ipa": "/ˈsɪmələ/",
+          "fr": "semblable"
+        },
+        {
+          "en": "special",
+          "ipa": "/ˈspeʃl/",
+          "fr": "spécial"
+        },
+        {
+          "en": "common",
+          "ipa": "/ˈkɒmən/",
+          "fr": "courant, commun"
+        },
+        {
+          "en": "strange",
+          "ipa": "/streɪndʒ/",
+          "fr": "étrange"
+        },
+        {
+          "en": "beautiful",
+          "ipa": "/ˈbjuːtɪfl/",
+          "fr": "beau"
+        },
+        {
+          "en": "ugly",
+          "ipa": "/ˈʌɡli/",
+          "fr": "laid"
+        },
+        {
+          "en": "nice",
+          "ipa": "/naɪs/",
+          "fr": "agréable, sympa"
+        },
+        {
+          "en": "lovely",
+          "ipa": "/ˈlʌvli/",
+          "fr": "charmant"
+        },
+        {
+          "en": "awful",
+          "ipa": "/ˈɔːfl/",
+          "fr": "affreux"
+        },
+        {
+          "en": "quiet",
+          "ipa": "/ˈkwaɪət/",
+          "fr": "calme, silencieux"
+        },
+        {
+          "en": "loud",
+          "ipa": "/laʊd/",
+          "fr": "bruyant, fort"
+        },
+        {
+          "en": "empty",
+          "ipa": "/ˈempti/",
+          "fr": "vide"
+        },
+        {
+          "en": "full",
+          "ipa": "/fʊl/",
+          "fr": "plein"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "theme": "Émotions, sentiments et caractère",
+      "words": [
+        {
+          "en": "feeling",
+          "ipa": "/ˈfiːlɪŋ/",
+          "fr": "sentiment"
+        },
+        {
+          "en": "emotion",
+          "ipa": "/ɪˈməʊʃn/",
+          "fr": "émotion"
+        },
+        {
+          "en": "happy",
+          "ipa": "/ˈhæpi/",
+          "fr": "heureux"
+        },
+        {
+          "en": "sad",
+          "ipa": "/sæd/",
+          "fr": "triste"
+        },
+        {
+          "en": "angry",
+          "ipa": "/ˈæŋɡri/",
+          "fr": "en colère"
+        },
+        {
+          "en": "afraid",
+          "ipa": "/əˈfreɪd/",
+          "fr": "effrayé, avoir peur"
+        },
+        {
+          "en": "scared",
+          "ipa": "/skeəd/",
+          "fr": "apeuré"
+        },
+        {
+          "en": "worried",
+          "ipa": "/ˈwʌrid/",
+          "fr": "inquiet"
+        },
+        {
+          "en": "nervous",
+          "ipa": "/ˈnɜːvəs/",
+          "fr": "nerveux, anxieux"
+        },
+        {
+          "en": "calm",
+          "ipa": "/kɑːm/",
+          "fr": "calme"
+        },
+        {
+          "en": "excited",
+          "ipa": "/ɪkˈsaɪtɪd/",
+          "fr": "enthousiaste, excité"
+        },
+        {
+          "en": "bored",
+          "ipa": "/bɔːd/",
+          "fr": "qui s'ennuie"
+        },
+        {
+          "en": "surprised",
+          "ipa": "/səˈpraɪzd/",
+          "fr": "surpris"
+        },
+        {
+          "en": "shocked",
+          "ipa": "/ʃɒkt/",
+          "fr": "choqué"
+        },
+        {
+          "en": "proud",
+          "ipa": "/praʊd/",
+          "fr": "fier"
+        },
+        {
+          "en": "ashamed",
+          "ipa": "/əˈʃeɪmd/",
+          "fr": "honteux"
+        },
+        {
+          "en": "guilty",
+          "ipa": "/ˈɡɪlti/",
+          "fr": "coupable"
+        },
+        {
+          "en": "jealous",
+          "ipa": "/ˈdʒeləs/",
+          "fr": "jaloux"
+        },
+        {
+          "en": "lonely",
+          "ipa": "/ˈləʊnli/",
+          "fr": "seul, esseulé"
+        },
+        {
+          "en": "glad",
+          "ipa": "/ɡlæd/",
+          "fr": "content"
+        },
+        {
+          "en": "pleased",
+          "ipa": "/pliːzd/",
+          "fr": "satisfait, ravi"
+        },
+        {
+          "en": "disappointed",
+          "ipa": "/ˌdɪsəˈpɔɪntɪd/",
+          "fr": "déçu"
+        },
+        {
+          "en": "upset",
+          "ipa": "/ʌpˈset/",
+          "fr": "contrarié, bouleversé"
+        },
+        {
+          "en": "confused",
+          "ipa": "/kənˈfjuːzd/",
+          "fr": "perdu, désorienté"
+        },
+        {
+          "en": "relaxed",
+          "ipa": "/rɪˈlækst/",
+          "fr": "détendu"
+        },
+        {
+          "en": "confident",
+          "ipa": "/ˈkɒnfɪdənt/",
+          "fr": "confiant, sûr de soi"
+        },
+        {
+          "en": "shy",
+          "ipa": "/ʃaɪ/",
+          "fr": "timide"
+        },
+        {
+          "en": "brave",
+          "ipa": "/breɪv/",
+          "fr": "courageux"
+        },
+        {
+          "en": "kind",
+          "ipa": "/kaɪnd/",
+          "fr": "gentil, sorte"
+        },
+        {
+          "en": "generous",
+          "ipa": "/ˈdʒenərəs/",
+          "fr": "généreux"
+        },
+        {
+          "en": "selfish",
+          "ipa": "/ˈselfɪʃ/",
+          "fr": "égoïste"
+        },
+        {
+          "en": "honest",
+          "ipa": "/ˈɒnɪst/",
+          "fr": "honnête"
+        },
+        {
+          "en": "polite",
+          "ipa": "/pəˈlaɪt/",
+          "fr": "poli"
+        },
+        {
+          "en": "rude",
+          "ipa": "/ruːd/",
+          "fr": "impoli, grossier"
+        },
+        {
+          "en": "friendly",
+          "ipa": "/ˈfrendli/",
+          "fr": "amical, sympathique"
+        },
+        {
+          "en": "funny",
+          "ipa": "/ˈfʌni/",
+          "fr": "drôle"
+        },
+        {
+          "en": "serious",
+          "ipa": "/ˈsɪəriəs/",
+          "fr": "sérieux"
+        },
+        {
+          "en": "clever",
+          "ipa": "/ˈklevə/",
+          "fr": "intelligent, malin"
+        },
+        {
+          "en": "stupid",
+          "ipa": "/ˈstjuːpɪd/",
+          "fr": "stupide"
+        },
+        {
+          "en": "lazy",
+          "ipa": "/ˈleɪzi/",
+          "fr": "paresseux"
+        },
+        {
+          "en": "hard-working",
+          "ipa": "/ˌhɑːd ˈwɜːkɪŋ/",
+          "fr": "travailleur"
+        },
+        {
+          "en": "curious",
+          "ipa": "/ˈkjʊəriəs/",
+          "fr": "curieux"
+        },
+        {
+          "en": "cheerful",
+          "ipa": "/ˈtʃɪəfl/",
+          "fr": "joyeux"
+        },
+        {
+          "en": "mood",
+          "ipa": "/muːd/",
+          "fr": "humeur"
+        },
+        {
+          "en": "smile",
+          "ipa": "/smaɪl/",
+          "fr": "sourire"
+        },
+        {
+          "en": "laugh",
+          "ipa": "/lɑːf/",
+          "fr": "rire"
+        },
+        {
+          "en": "cry",
+          "ipa": "/kraɪ/",
+          "fr": "pleurer"
+        },
+        {
+          "en": "fear",
+          "ipa": "/fɪə/",
+          "fr": "peur"
+        },
+        {
+          "en": "joy",
+          "ipa": "/dʒɔɪ/",
+          "fr": "joie"
+        },
+        {
+          "en": "anger",
+          "ipa": "/ˈæŋɡə/",
+          "fr": "colère"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "theme": "Société, politique et droit",
+      "words": [
+        {
+          "en": "society",
+          "ipa": "/səˈsaɪəti/",
+          "fr": "société"
+        },
+        {
+          "en": "government",
+          "ipa": "/ˈɡʌvənmənt/",
+          "fr": "gouvernement"
+        },
+        {
+          "en": "state",
+          "ipa": "/steɪt/",
+          "fr": "État, déclarer"
+        },
+        {
+          "en": "country",
+          "ipa": "/ˈkʌntri/",
+          "fr": "pays"
+        },
+        {
+          "en": "nation",
+          "ipa": "/ˈneɪʃn/",
+          "fr": "nation"
+        },
+        {
+          "en": "president",
+          "ipa": "/ˈprezɪdənt/",
+          "fr": "président"
+        },
+        {
+          "en": "minister",
+          "ipa": "/ˈmɪnɪstə/",
+          "fr": "ministre"
+        },
+        {
+          "en": "king",
+          "ipa": "/kɪŋ/",
+          "fr": "roi"
+        },
+        {
+          "en": "queen",
+          "ipa": "/kwiːn/",
+          "fr": "reine"
+        },
+        {
+          "en": "leader",
+          "ipa": "/ˈliːdə/",
+          "fr": "dirigeant, chef"
+        },
+        {
+          "en": "citizen",
+          "ipa": "/ˈsɪtɪzn/",
+          "fr": "citoyen"
+        },
+        {
+          "en": "election",
+          "ipa": "/ɪˈlekʃn/",
+          "fr": "élection"
+        },
+        {
+          "en": "vote",
+          "ipa": "/vəʊt/",
+          "fr": "voter, vote"
+        },
+        {
+          "en": "party",
+          "ipa": "/ˈpɑːti/",
+          "fr": "parti, fête"
+        },
+        {
+          "en": "policy",
+          "ipa": "/ˈpɒləsi/",
+          "fr": "politique (mesure)"
+        },
+        {
+          "en": "politics",
+          "ipa": "/ˈpɒlətɪks/",
+          "fr": "politique (domaine)"
+        },
+        {
+          "en": "democracy",
+          "ipa": "/dɪˈmɒkrəsi/",
+          "fr": "démocratie"
+        },
+        {
+          "en": "freedom",
+          "ipa": "/ˈfriːdəm/",
+          "fr": "liberté"
+        },
+        {
+          "en": "equality",
+          "ipa": "/ɪˈkwɒləti/",
+          "fr": "égalité"
+        },
+        {
+          "en": "law",
+          "ipa": "/lɔː/",
+          "fr": "loi, droit"
+        },
+        {
+          "en": "legal",
+          "ipa": "/ˈliːɡl/",
+          "fr": "légal"
+        },
+        {
+          "en": "illegal",
+          "ipa": "/ɪˈliːɡl/",
+          "fr": "illégal"
+        },
+        {
+          "en": "court",
+          "ipa": "/kɔːt/",
+          "fr": "tribunal, court"
+        },
+        {
+          "en": "judge",
+          "ipa": "/dʒʌdʒ/",
+          "fr": "juge, juger"
+        },
+        {
+          "en": "jury",
+          "ipa": "/ˈdʒʊəri/",
+          "fr": "jury"
+        },
+        {
+          "en": "trial",
+          "ipa": "/ˈtraɪəl/",
+          "fr": "procès, essai"
+        },
+        {
+          "en": "crime",
+          "ipa": "/kraɪm/",
+          "fr": "crime, délit"
+        },
+        {
+          "en": "criminal",
+          "ipa": "/ˈkrɪmɪnl/",
+          "fr": "criminel"
+        },
+        {
+          "en": "thief",
+          "ipa": "/θiːf/",
+          "fr": "voleur"
+        },
+        {
+          "en": "steal",
+          "ipa": "/stiːl/",
+          "fr": "voler, dérober"
+        },
+        {
+          "en": "prison",
+          "ipa": "/ˈprɪzn/",
+          "fr": "prison"
+        },
+        {
+          "en": "police",
+          "ipa": "/pəˈliːs/",
+          "fr": "police"
+        },
+        {
+          "en": "arrest",
+          "ipa": "/əˈrest/",
+          "fr": "arrêter (police)"
+        },
+        {
+          "en": "innocent",
+          "ipa": "/ˈɪnəsnt/",
+          "fr": "innocent"
+        },
+        {
+          "en": "punishment",
+          "ipa": "/ˈpʌnɪʃmənt/",
+          "fr": "punition"
+        },
+        {
+          "en": "fine",
+          "ipa": "/faɪn/",
+          "fr": "amende, très bien"
+        },
+        {
+          "en": "rule",
+          "ipa": "/ruːl/",
+          "fr": "règle, gouverner"
+        },
+        {
+          "en": "duty",
+          "ipa": "/ˈdjuːti/",
+          "fr": "devoir, obligation"
+        },
+        {
+          "en": "war",
+          "ipa": "/wɔː/",
+          "fr": "guerre"
+        },
+        {
+          "en": "peace",
+          "ipa": "/piːs/",
+          "fr": "paix"
+        },
+        {
+          "en": "army",
+          "ipa": "/ˈɑːmi/",
+          "fr": "armée"
+        },
+        {
+          "en": "weapon",
+          "ipa": "/ˈwepən/",
+          "fr": "arme"
+        },
+        {
+          "en": "power",
+          "ipa": "/ˈpaʊə/",
+          "fr": "pouvoir, puissance"
+        },
+        {
+          "en": "authority",
+          "ipa": "/ɔːˈθɒrəti/",
+          "fr": "autorité"
+        },
+        {
+          "en": "protest",
+          "ipa": "/ˈprəʊtest/",
+          "fr": "manifestation"
+        },
+        {
+          "en": "strike",
+          "ipa": "/straɪk/",
+          "fr": "grève, frapper"
+        },
+        {
+          "en": "union",
+          "ipa": "/ˈjuːnjən/",
+          "fr": "syndicat, union"
+        },
+        {
+          "en": "refugee",
+          "ipa": "/ˌrefjuˈdʒiː/",
+          "fr": "réfugié"
+        },
+        {
+          "en": "immigration",
+          "ipa": "/ˌɪmɪˈɡreɪʃn/",
+          "fr": "immigration"
+        },
+        {
+          "en": "religion",
+          "ipa": "/rɪˈlɪdʒən/",
+          "fr": "religion"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "theme": "Sports, loisirs, arts et culture",
+      "words": [
+        {
+          "en": "sport",
+          "ipa": "/spɔːt/",
+          "fr": "sport"
+        },
+        {
+          "en": "game",
+          "ipa": "/ɡeɪm/",
+          "fr": "jeu, match"
+        },
+        {
+          "en": "match",
+          "ipa": "/mætʃ/",
+          "fr": "match, correspondre"
+        },
+        {
+          "en": "player",
+          "ipa": "/ˈpleɪə/",
+          "fr": "joueur"
+        },
+        {
+          "en": "football",
+          "ipa": "/ˈfʊtbɔːl/",
+          "fr": "football"
+        },
+        {
+          "en": "tennis",
+          "ipa": "/ˈtenɪs/",
+          "fr": "tennis"
+        },
+        {
+          "en": "basketball",
+          "ipa": "/ˈbɑːskɪtbɔːl/",
+          "fr": "basket-ball"
+        },
+        {
+          "en": "swimming",
+          "ipa": "/ˈswɪmɪŋ/",
+          "fr": "natation"
+        },
+        {
+          "en": "running",
+          "ipa": "/ˈrʌnɪŋ/",
+          "fr": "course à pied"
+        },
+        {
+          "en": "cycling",
+          "ipa": "/ˈsaɪklɪŋ/",
+          "fr": "cyclisme"
+        },
+        {
+          "en": "skiing",
+          "ipa": "/ˈskiːɪŋ/",
+          "fr": "ski"
+        },
+        {
+          "en": "dancing",
+          "ipa": "/ˈdɑːnsɪŋ/",
+          "fr": "danse"
+        },
+        {
+          "en": "gym",
+          "ipa": "/dʒɪm/",
+          "fr": "salle de sport"
+        },
+        {
+          "en": "coach",
+          "ipa": "/kəʊtʃ/",
+          "fr": "entraîneur, car"
+        },
+        {
+          "en": "referee",
+          "ipa": "/ˌrefəˈriː/",
+          "fr": "arbitre"
+        },
+        {
+          "en": "score",
+          "ipa": "/skɔː/",
+          "fr": "score, marquer"
+        },
+        {
+          "en": "goal",
+          "ipa": "/ɡəʊl/",
+          "fr": "but, objectif"
+        },
+        {
+          "en": "winner",
+          "ipa": "/ˈwɪnə/",
+          "fr": "gagnant"
+        },
+        {
+          "en": "champion",
+          "ipa": "/ˈtʃæmpiən/",
+          "fr": "champion"
+        },
+        {
+          "en": "medal",
+          "ipa": "/ˈmedl/",
+          "fr": "médaille"
+        },
+        {
+          "en": "prize",
+          "ipa": "/praɪz/",
+          "fr": "prix, récompense"
+        },
+        {
+          "en": "race",
+          "ipa": "/reɪs/",
+          "fr": "course"
+        },
+        {
+          "en": "ball",
+          "ipa": "/bɔːl/",
+          "fr": "ballon, balle"
+        },
+        {
+          "en": "fitness",
+          "ipa": "/ˈfɪtnəs/",
+          "fr": "forme physique"
+        },
+        {
+          "en": "hobby",
+          "ipa": "/ˈhɒbi/",
+          "fr": "passe-temps"
+        },
+        {
+          "en": "free time",
+          "ipa": "/ˌfriː ˈtaɪm/",
+          "fr": "temps libre"
+        },
+        {
+          "en": "music",
+          "ipa": "/ˈmjuːzɪk/",
+          "fr": "musique"
+        },
+        {
+          "en": "song",
+          "ipa": "/sɒŋ/",
+          "fr": "chanson"
+        },
+        {
+          "en": "singer",
+          "ipa": "/ˈsɪŋə/",
+          "fr": "chanteur"
+        },
+        {
+          "en": "sing",
+          "ipa": "/sɪŋ/",
+          "fr": "chanter"
+        },
+        {
+          "en": "band",
+          "ipa": "/bænd/",
+          "fr": "groupe (musique)"
+        },
+        {
+          "en": "concert",
+          "ipa": "/ˈkɒnsət/",
+          "fr": "concert"
+        },
+        {
+          "en": "instrument",
+          "ipa": "/ˈɪnstrəmənt/",
+          "fr": "instrument"
+        },
+        {
+          "en": "guitar",
+          "ipa": "/ɡɪˈtɑː/",
+          "fr": "guitare"
+        },
+        {
+          "en": "piano",
+          "ipa": "/piˈænəʊ/",
+          "fr": "piano"
+        },
+        {
+          "en": "dance",
+          "ipa": "/dɑːns/",
+          "fr": "danser, danse"
+        },
+        {
+          "en": "art",
+          "ipa": "/ɑːt/",
+          "fr": "art"
+        },
+        {
+          "en": "painting",
+          "ipa": "/ˈpeɪntɪŋ/",
+          "fr": "peinture, tableau"
+        },
+        {
+          "en": "draw",
+          "ipa": "/drɔː/",
+          "fr": "dessiner, tirer"
+        },
+        {
+          "en": "photo",
+          "ipa": "/ˈfəʊtəʊ/",
+          "fr": "photo"
+        },
+        {
+          "en": "actor",
+          "ipa": "/ˈæktə/",
+          "fr": "acteur"
+        },
+        {
+          "en": "show",
+          "ipa": "/ʃəʊ/",
+          "fr": "spectacle, montrer"
+        },
+        {
+          "en": "novel",
+          "ipa": "/ˈnɒvl/",
+          "fr": "roman"
+        },
+        {
+          "en": "writer",
+          "ipa": "/ˈraɪtə/",
+          "fr": "écrivain"
+        },
+        {
+          "en": "culture",
+          "ipa": "/ˈkʌltʃə/",
+          "fr": "culture"
+        },
+        {
+          "en": "festival",
+          "ipa": "/ˈfestɪvl/",
+          "fr": "festival, fête"
+        },
+        {
+          "en": "celebrate",
+          "ipa": "/ˈselɪbreɪt/",
+          "fr": "célébrer, fêter"
+        },
+        {
+          "en": "gift",
+          "ipa": "/ɡɪft/",
+          "fr": "cadeau"
+        },
+        {
+          "en": "enjoy",
+          "ipa": "/ɪnˈdʒɔɪ/",
+          "fr": "apprécier, savourer"
+        },
+        {
+          "en": "fun",
+          "ipa": "/fʌn/",
+          "fr": "amusement"
+        }
+      ]
+    }
+  ]
+}
